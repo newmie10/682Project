@@ -44,9 +44,13 @@ def main(args):
     if args.output.exists():
         raise FileExistsError(f"Choose a fresh output directory: {args.output}")
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    device = torch.device(args.device)
-    if device.type == "cuda" and not torch.cuda.is_available():
-        raise SystemExit("CUDA is unavailable in this process")
+    device_name = args.device
+    if device_name == "auto":
+        device_name = "cuda" if torch.cuda.is_available() else "cpu"
+    if device_name == "cuda" and not torch.cuda.is_available():
+        raise SystemExit("CUDA is unavailable. Run with --device cpu or omit --device.")
+    device = torch.device(device_name)
+    print(f"Running on {device}", flush=True)
     from .images import embeddings
 
     title, image = embeddings(rows, args.archive, args.cache, device)
@@ -192,7 +196,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "--archive", type=Path, default=Path.home() / "Downloads/img_yt.zip"
     )
-    parser.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
+    parser.add_argument(
+        "--device",
+        choices=("auto", "cpu", "cuda"),
+        default="auto",
+        help="Use CUDA if available, otherwise CPU (default: auto).",
+    )
     parser.add_argument("--cache", type=Path, default=Path("artifacts/clip.npz"))
     parser.add_argument("--output", type=Path, default=Path("artifacts/20k-results"))
     parser.add_argument(

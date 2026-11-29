@@ -8,11 +8,19 @@ We predict a video's cumulative views after 1, 7 and 30 days. Both models see th
 
 Download `basic_view_pn.csv` and `img_yt.zip` to `~/Downloads` and leave the archive zipped. [SMTPD dataset](https://drive.google.com/drive/folders/1PmUrmfCAyH-jzUP-BSk0KeEpx19nOaBM?usp=sharing) · [Dataset paper](https://openaccess.thecvf.com/content/CVPR2025/html/Xu_SMTPD_A_New_Benchmark_for_Temporal_Prediction_of_Social_Media_CVPR_2025_paper.html)
 
-From a Python 3.14 environment with CUDA-enabled PyTorch, run:
+From a Python 3.14 environment, install the requirements and run the experiment.
 
 ```sh
 python -m pip install -r requirements.txt
-python -m thumbnail_study.run --device cuda
+python -m thumbnail_study.run
 ```
 
-The code and fixed splits are in `thumbnail_study/`. The runner caches CLIP embeddings and writes predictions, swaps and metrics to `artifacts/20k-results/`. The published run reused some CPU-extracted embeddings, so a fresh GPU run can differ slightly.
+The runner uses CUDA when available and otherwise runs on CPU. Pass `--device cpu` to choose CPU explicitly. The first run downloads CLIP weights and computes embeddings for 22,870 videos, which takes longer on CPU. Later runs reuse those embeddings.
+
+On Linux or Windows, you can install the CPU-only PyTorch wheels before installing the requirements to skip the CUDA package downloads.
+
+```sh
+python -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+```
+
+The code and fixed splits are in `thumbnail_study/`. The runner writes predictions, swaps and metrics to `artifacts/20k-results/`. Scores can vary slightly with the device used for embedding extraction and training.
