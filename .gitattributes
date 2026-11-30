@@ -1,0 +1,2 @@
+results/full-corpus/predictions.csv -text whitespace=cr-at-eol
+results/full-corpus/swaps.csv -text whitespace=cr-at-eol

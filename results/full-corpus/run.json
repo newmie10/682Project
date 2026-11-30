@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "b430b1d872dd30d3864d984ff740265c3e2ec3af8210c794f3bbf2a56a23bd47",
+  "device": "cuda",
+  "batch_size": 512,
+  "max_epochs": 25,
+  "seeds": [
+    682,
+    683
+  ],
+  "arms": [
+    "metadata",
+    "clip_title_baseline",
+    "clip_image"
+  ],
+  "split_counts": {
+    "test": 5000,
+    "train": 132769,
+    "prior_holdout": 2842,
+    "validation": 2500
+  },
+  "primary_horizon": 30
+}

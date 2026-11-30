@@ -1,26 +1,24 @@
 # Can a thumbnail improve a YouTube view forecast?
 
-We predict a video's cumulative views after 1, 7 and 30 days. Both models see the title, recorded subscriber count and category. One also sees the archived thumbnail. To test whether the specific picture matters, we swap in another thumbnail from the same creator and category while keeping the title fixed.
+Our CS 682 study predicts cumulative YouTube views after 1, 7, and 30 days. We compare category and recorded subscriber features alone, with the title, and with both title and thumbnail. The final benchmark trained on 132,769 videos and scored 5,000 fresh videos.
 
-**20,000-video experiment.** Adding the thumbnail lowered mean absolute log-view error at all three horizons, on both development cohorts, with both training seeds. At day 30 on the 1,000 random videos, error fell from 1.232 to 1.186 and from 1.242 to 1.189. On repeated uploads, the original picture's advantage over a swap was less consistent across seeds. [Scores and confidence intervals](results.csv)
+At day 30, adding thumbnails lowered mean absolute `log1p` view error by **3.3% and 4.4%** across two seeds. The same-creator thumbnail swap and within-creator ranking tests were inconclusive on the fresh cohort.
 
-## Reproduce the experiment
+- [Project handoff](HANDOFF.md) explains the models, results, and what the poster can claim.
+- [Full benchmark summary](results/full-corpus/summary.csv) has six rows for plotting. [Detailed metrics](results/full-corpus/metrics.json) include uncertainty, ranking, and swap coverage.
+- [Video forecasts](results/full-corpus/predictions.csv) and [swap forecasts](results/full-corpus/swaps.csv) provide the outputs for follow-up analysis. The [20K development scores](results.csv) document a separate pilot.
 
-Download `basic_view_pn.csv` and `img_yt.zip` to `~/Downloads` and leave the archive zipped. [SMTPD dataset](https://drive.google.com/drive/folders/1PmUrmfCAyH-jzUP-BSk0KeEpx19nOaBM?usp=sharing) · [Dataset paper](https://openaccess.thecvf.com/content/CVPR2025/html/Xu_SMTPD_A_New_Benchmark_for_Temporal_Prediction_of_Social_Media_CVPR_2025_paper.html)
+## Reproduce the benchmark
 
-From a Python 3.14 environment, install the requirements and run the experiment.
+Get `basic_view_pn.csv` and `img_yt.zip` from SMTPD. Keep the archive zipped and put both files in `~/Downloads`. The run requires Python 3.14 with the listed dependencies. Use a CUDA machine for the full run. [SMTPD release](https://github.com/zhuwei321/SMTPD) · [Dataset files](https://drive.google.com/drive/folders/1PmUrmfCAyH-jzUP-BSk0KeEpx19nOaBM?usp=sharing)
 
 ```sh
 python -m pip install -r requirements.txt
-python -m thumbnail_study.run
+python -m thumbnail_study.full_manifest --frozen-results results/full-corpus
+python -m thumbnail_study.full_embeddings --device cuda
+python -m thumbnail_study.full_run --device cuda
 ```
 
-The runner uses CUDA when available and otherwise runs on CPU. Pass `--device cpu` to choose CPU explicitly. The first run downloads CLIP weights and computes embeddings for 22,870 videos, which takes longer on CPU. Later runs reuse those embeddings.
+The manifest step reconstructs the exact benchmark split from the original release and checks its SHA-256. Training and evaluation write to `artifacts/full_corpus/benchmark/`. The published run reused some previously computed embeddings and ran on UMass COOK. Fresh extraction and different hardware or library versions may yield slightly different forecasts. To use COOK, first run the manifest step and cache CLIP locally with `python -m thumbnail_study.full_embeddings --device cpu --max-chunks 1`. From the campus network or VPN, run `bash thumbnail_study/full_cook.sh YOUR_NETID`. The launcher uploads the files, submits the GPU job, and downloads the results.
 
-On Linux or Windows, you can install the CPU-only PyTorch wheels before installing the requirements to skip the CUDA package downloads.
-
-```sh
-python -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
-```
-
-The code and fixed splits are in `thumbnail_study/`. The runner writes predictions, swaps and metrics to `artifacts/20k-results/`. Scores can vary slightly with the device used for embedding extraction and training.
+For a smaller run, use `python -m thumbnail_study.run`. It reproduces the 20K development comparison and writes to `artifacts/20k-results/`. Both embedding runners accept `--device cpu` for CPU environments.

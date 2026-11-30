@@ -1,0 +1,85 @@
+{
+  "input_rows": 282481,
+  "usable_rows": 143111,
+  "metadata_sha256": "1c7647f513d69c5926319bc690004b5efabd6f058938c741a81c979cd84a1ed5",
+  "archive_bytes": 9929467159,
+  "split_counts": {
+    "test": 5000,
+    "train": 132769,
+    "prior_holdout": 2842,
+    "validation": 2500
+  },
+  "exclusions": {
+    "duration_at_most_three_minutes": 125600,
+    "missing_youtube_handle": 6817,
+    "ambiguous_metadata_duplicate": 518,
+    "missing_title": 56,
+    "explicit_stream_or_compilation": 4,
+    "unreadable_thumbnail": 6320,
+    "solid_color_placeholder": 51,
+    "absent_thumbnail": 4
+  },
+  "categories": {
+    "test": {
+      "Autos  Vehicles": 73,
+      "News & Politics": 281,
+      "People  Blogs": 1762,
+      "Pets  Animals": 53,
+      "Education": 453,
+      "Gaming": 772,
+      "Howto  Style": 235,
+      "Music": 297,
+      "Entertainment": 391,
+      "Comedy": 43,
+      "Sports": 196,
+      "Science  Technology": 100,
+      "Travel  Events": 87,
+      "Nonprofits  Activism": 137,
+      "Film  Animation": 120
+    },
+    "train": {
+      "Film  Animation": 2675,
+      "People  Blogs": 32636,
+      "Howto  Style": 4546,
+      "News & Politics": 17285,
+      "Education": 8789,
+      "Science  Technology": 1750,
+      "Entertainment": 16728,
+      "Comedy": 914,
+      "Nonprofits  Activism": 2552,
+      "Gaming": 30965,
+      "Travel  Events": 1833,
+      "Music": 5891,
+      "Sports": 3962,
+      "Autos  Vehicles": 1465,
+      "Pets  Animals": 778
+    },
+    "prior_holdout": {
+      "Entertainment": 862,
+      "News & Politics": 1323,
+      "Gaming": 655,
+      "People  Blogs": 2
+    },
+    "validation": {
+      "Gaming": 383,
+      "Sports": 109,
+      "Autos  Vehicles": 45,
+      "People  Blogs": 844,
+      "Education": 253,
+      "Entertainment": 199,
+      "News & Politics": 131,
+      "Howto  Style": 112,
+      "Nonprofits  Activism": 64,
+      "Music": 161,
+      "Pets  Animals": 22,
+      "Film  Animation": 75,
+      "Science  Technology": 36,
+      "Travel  Events": 44,
+      "Comedy": 22
+    }
+  },
+  "prior_video_ids": 38795,
+  "exact_image_groups": 139924,
+  "eligibility": "longer than 3 minutes, recognized uploader, valid inputs and all three cumulative targets, readable non-portrait non-placeholder JPEG, exclude explicit stream and compilation labels",
+  "manifest_sha256": "b430b1d872dd30d3864d984ff740265c3e2ec3af8210c794f3bbf2a56a23bd47"
+}

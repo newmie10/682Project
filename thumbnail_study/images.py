@@ -34,8 +34,7 @@ def clip_batch(model, processor, images, titles, device):
         max_length=77,
         return_tensors="pt",
     ).to(device)
-    if device.type == "cuda":
-        inputs["pixel_values"] = inputs["pixel_values"].half()
+    inputs["pixel_values"] = inputs["pixel_values"].to(dtype=model.dtype)
     with torch.inference_mode():
         output = model(**inputs)
     return (
