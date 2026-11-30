@@ -1,0 +1,2200 @@
+{
+  "split_counts": {
+    "repeated": 17985,
+    "fresh": 5000,
+    "train": 114072,
+    "validation": 2500
+  },
+  "split_sha256": "3ece6181ee41d9ca03fffcc7d55e6218cadc8bf3cc693fddc41f31eea293e9c3",
+  "day": 30,
+  "frozen_model_on_fresh_cohort": {
+    "682": {
+      "all_eligible": {
+        "videos": 3200,
+        "mean_error": {
+          "original": 1.2112838040832679,
+          "text_masked": 1.2511233646215367,
+          "control_masked": 1.2278941335034939
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.023229231118042884,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            0.008635972686951302,
+            0.037548500067675815
+          ],
+          "videos_with_lower_error": 1668
+        }
+      },
+      "Autos  Vehicles": {
+        "videos": 50,
+        "mean_error": {
+          "original": 0.9938482970710822,
+          "text_masked": 1.0338712003320691,
+          "control_masked": 1.079889514530034
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": -0.0460183141979649,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.18918974169474792,
+            0.08907908358151859
+          ],
+          "videos_with_lower_error": 25
+        }
+      },
+      "News & Politics": {
+        "videos": 201,
+        "mean_error": {
+          "original": 1.4044015176346711,
+          "text_masked": 1.4506761152696337,
+          "control_masked": 1.4060290385635899
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.044647076706043884,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.024945234032057288,
+            0.11242800002560593
+          ],
+          "videos_with_lower_error": 108
+        }
+      },
+      "People  Blogs": {
+        "videos": 1057,
+        "mean_error": {
+          "original": 1.2837283750211699,
+          "text_masked": 1.3289742459655647,
+          "control_masked": 1.3074155834148602
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.021558662550704648,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.003784837999842688,
+            0.04638333653903824
+          ],
+          "videos_with_lower_error": 564
+        }
+      },
+      "Education": {
+        "videos": 238,
+        "mean_error": {
+          "original": 1.227873753862047,
+          "text_masked": 1.285622265990485,
+          "control_masked": 1.2375961138024818
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.04802615218800347,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.008949682044077952,
+            0.10329920426214177
+          ],
+          "videos_with_lower_error": 133
+        }
+      },
+      "Gaming": {
+        "videos": 531,
+        "mean_error": {
+          "original": 1.0348451623429598,
+          "text_masked": 1.0668013123331188,
+          "control_masked": 1.0546635929719619
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.012137719361156953,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.018427033970670515,
+            0.04206824521047399
+          ],
+          "videos_with_lower_error": 275
+        }
+      },
+      "Howto  Style": {
+        "videos": 144,
+        "mean_error": {
+          "original": 1.1302696960032135,
+          "text_masked": 1.1981837825166357,
+          "control_masked": 1.1229821830133124
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.07520159950332328,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            0.00884642025656572,
+            0.14282776298015884
+          ],
+          "videos_with_lower_error": 86
+        }
+      },
+      "Music": {
+        "videos": 209,
+        "mean_error": {
+          "original": 1.2519530452563798,
+          "text_masked": 1.2973624277442963,
+          "control_masked": 1.2569919365489939
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.04037049119530227,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.014012399571166874,
+            0.09691035079934222
+          ],
+          "videos_with_lower_error": 108
+        }
+      },
+      "Entertainment": {
+        "videos": 254,
+        "mean_error": {
+          "original": 1.1945496337297685,
+          "text_masked": 1.2170455843969668,
+          "control_masked": 1.2025317067716448
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.014513877625322285,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.03786421926224865,
+            0.0663032480184878
+          ],
+          "videos_with_lower_error": 127
+        }
+      },
+      "Sports": {
+        "videos": 144,
+        "mean_error": {
+          "original": 1.25858601431113,
+          "text_masked": 1.2692550509548464,
+          "control_masked": 1.2754503070148147
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": -0.006195256059968451,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.0707976781562883,
+            0.05872991671855697
+          ],
+          "videos_with_lower_error": 70
+        }
+      },
+      "Science  Technology": {
+        "videos": 71,
+        "mean_error": {
+          "original": 1.1540089702272334,
+          "text_masked": 1.1937729936242147,
+          "control_masked": 1.1488949438214708
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.044878049802744,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.043279899742814515,
+            0.13488176178407268
+          ],
+          "videos_with_lower_error": 33
+        }
+      },
+      "Travel  Events": {
+        "videos": 63,
+        "mean_error": {
+          "original": 1.4015360621003425,
+          "text_masked": 1.4923312114350653,
+          "control_masked": 1.4264788503631867
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.06585236107187875,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.028850803257885093,
+            0.16452418986805856
+          ],
+          "videos_with_lower_error": 31
+        }
+      },
+      "Nonprofits  Activism": {
+        "videos": 117,
+        "mean_error": {
+          "original": 0.8638644986268941,
+          "text_masked": 0.8607912240111635,
+          "control_masked": 0.8705627096979139
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": -0.009771485686750314,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.08734944507267328,
+            0.06661775807010488
+          ],
+          "videos_with_lower_error": 58
+        }
+      },
+      "Film  Animation": {
+        "videos": 75,
+        "mean_error": {
+          "original": 1.4284893720204825,
+          "text_masked": 1.479435042650327,
+          "control_masked": 1.4359796094525594
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.04345543319776754,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.0581401814270417,
+            0.15189279883728432
+          ],
+          "videos_with_lower_error": 35
+        }
+      },
+      "news_vs_other": {
+        "news_videos": 201,
+        "other_videos": 2999,
+        "difference_news_minus_other": 0.022853319733778993,
+        "creator_bootstrap_95_percent": [
+          -0.04840705995166768,
+          0.09058390506223249
+        ]
+      }
+    },
+    "683": {
+      "all_eligible": {
+        "videos": 3200,
+        "mean_error": {
+          "original": 1.2078272629134714,
+          "text_masked": 1.2459785943788289,
+          "control_masked": 1.2303429540169433
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.01563564036188583,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            3.0174486422158326e-05,
+            0.031033591723287523
+          ],
+          "videos_with_lower_error": 1647
+        }
+      },
+      "Autos  Vehicles": {
+        "videos": 50,
+        "mean_error": {
+          "original": 0.9827421780822502,
+          "text_masked": 0.9629339008821504,
+          "control_masked": 1.0351540014266802
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": -0.0722201005445297,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.21268345362070656,
+            0.06764122622584971
+          ],
+          "videos_with_lower_error": 23
+        }
+      },
+      "News & Politics": {
+        "videos": 201,
+        "mean_error": {
+          "original": 1.4369639562928216,
+          "text_masked": 1.4565897517335986,
+          "control_masked": 1.4308787645446563
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.02571098718894216,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.05048498461480845,
+            0.10306237320876332
+          ],
+          "videos_with_lower_error": 96
+        }
+      },
+      "People  Blogs": {
+        "videos": 1057,
+        "mean_error": {
+          "original": 1.299368801287194,
+          "text_masked": 1.3317792614728454,
+          "control_masked": 1.3279469335079748
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.0038323279648706772,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.024441018381990153,
+            0.03154701823278883
+          ],
+          "videos_with_lower_error": 540
+        }
+      },
+      "Education": {
+        "videos": 238,
+        "mean_error": {
+          "original": 1.1931082417811487,
+          "text_masked": 1.2408852944158342,
+          "control_masked": 1.2215840375963314
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.0193012568195028,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.03695815925151856,
+            0.0752730321177402
+          ],
+          "videos_with_lower_error": 127
+        }
+      },
+      "Gaming": {
+        "videos": 531,
+        "mean_error": {
+          "original": 1.0496267235518373,
+          "text_masked": 1.0823862090410692,
+          "control_masked": 1.0729209789449483
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.009465230096120762,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.022997070555123997,
+            0.042270026996653665
+          ],
+          "videos_with_lower_error": 266
+        }
+      },
+      "Howto  Style": {
+        "videos": 144,
+        "mean_error": {
+          "original": 1.0752199466915775,
+          "text_masked": 1.1694299781353292,
+          "control_masked": 1.0956661400016685
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.07376383813366075,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            0.0010619426464623023,
+            0.14561848163735422
+          ],
+          "videos_with_lower_error": 84
+        }
+      },
+      "Music": {
+        "videos": 209,
+        "mean_error": {
+          "original": 1.1846994369349284,
+          "text_masked": 1.2646949989321323,
+          "control_masked": 1.2196132125479104
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.04508178638422213,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.011999720318360408,
+            0.09869201733455132
+          ],
+          "videos_with_lower_error": 124
+        }
+      },
+      "Entertainment": {
+        "videos": 254,
+        "mean_error": {
+          "original": 1.200962542039675,
+          "text_masked": 1.2218608875999346,
+          "control_masked": 1.2376961970548916
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": -0.015835309454956693,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.0711324673378636,
+            0.03738310567683203
+          ],
+          "videos_with_lower_error": 118
+        }
+      },
+      "Sports": {
+        "videos": 144,
+        "mean_error": {
+          "original": 1.2568105309861215,
+          "text_masked": 1.2812351380488722,
+          "control_masked": 1.2606167338521799
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.020618404196692267,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.04028739617254719,
+            0.08107005030941716
+          ],
+          "videos_with_lower_error": 73
+        }
+      },
+      "Science  Technology": {
+        "videos": 71,
+        "mean_error": {
+          "original": 1.1208275384962092,
+          "text_masked": 1.186438207282426,
+          "control_masked": 1.1159204848665134
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.07051772241591278,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.03578914855009814,
+            0.1857768187933659
+          ],
+          "videos_with_lower_error": 36
+        }
+      },
+      "Travel  Events": {
+        "videos": 63,
+        "mean_error": {
+          "original": 1.375476770732247,
+          "text_masked": 1.431879181041818,
+          "control_masked": 1.3687455746485189
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.06313360639329912,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.02930398712630701,
+            0.1607483084207846
+          ],
+          "videos_with_lower_error": 34
+        }
+      },
+      "Nonprofits  Activism": {
+        "videos": 117,
+        "mean_error": {
+          "original": 0.8478293257701639,
+          "text_masked": 0.8646997961954249,
+          "control_masked": 0.837027456939903
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.027672339255521768,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            -0.05102491697885582,
+            0.1069275830147926
+          ],
+          "videos_with_lower_error": 62
+        }
+      },
+      "Film  Animation": {
+        "videos": 75,
+        "mean_error": {
+          "original": 1.3634019662486132,
+          "text_masked": 1.4666219298476753,
+          "control_masked": 1.3636998877142064
+        },
+        "extra_error_when_masking_text": {
+          "mean_log_error_reduction": 0.10292204213346869,
+          "fixed_predictions_uploader_bootstrap_95_percent": [
+            0.0032975158457950503,
+            0.20226961461427104
+          ],
+          "videos_with_lower_error": 42
+        }
+      },
+      "news_vs_other": {
+        "news_videos": 201,
+        "other_videos": 2999,
+        "difference_news_minus_other": 0.010750620155578615,
+        "creator_bootstrap_95_percent": [
+          -0.06709776911990611,
+          0.08632107453480181
+        ]
+      }
+    }
+  },
+  "results": {
+    "682": {
+      "fresh": {
+        "all": {
+          "videos": 5000,
+          "mean_error": {
+            "title": 1.3073856022227948,
+            "original": 1.2717275045696894,
+            "text_masked": 1.2770437502274592,
+            "control_masked": 1.275899356938964
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.03565809765310556,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.019695233221460013,
+              0.05144793288302994
+            ],
+            "videos_with_lower_error": 2593
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.0011443932884951514,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.012941320037429555,
+              0.015113867485097826
+            ],
+            "videos_with_lower_error": 2528
+          }
+        },
+        "mask_eligible": {
+          "videos": 3200,
+          "mean_error": {
+            "title": 1.3003684771071573,
+            "original": 1.2593279959988863,
+            "text_masked": 1.2685598122777961,
+            "control_masked": 1.266080747339236
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.04104048110827122,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.021247512381415746,
+              0.06126407120904582
+            ],
+            "videos_with_lower_error": 1681
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.0024790649385601337,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.015048177836712435,
+              0.02002327113828816
+            ],
+            "videos_with_lower_error": 1628
+          }
+        },
+        "Autos  Vehicles": {
+          "videos": 50,
+          "mean_error": {
+            "title": 1.2583321011453394,
+            "original": 1.0199059964384274,
+            "text_masked": 1.03349463379093,
+            "control_masked": 1.054039643799403
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.23842610470691245,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.08897502967656382,
+              0.38816027871824954
+            ],
+            "videos_with_lower_error": 34
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.02054501000847285,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1605884645059077,
+              0.10811968972738292
+            ],
+            "videos_with_lower_error": 26
+          }
+        },
+        "Education": {
+          "videos": 238,
+          "mean_error": {
+            "title": 1.3218313136142512,
+            "original": 1.2778709807176276,
+            "text_masked": 1.3259232241103918,
+            "control_masked": 1.2889107332898342
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.04396033289662344,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.027967742740907686,
+              0.11676251106858683
+            ],
+            "videos_with_lower_error": 129
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.03701249082055741,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02716230814039703,
+              0.0998618504771927
+            ],
+            "videos_with_lower_error": 130
+          }
+        },
+        "Entertainment": {
+          "videos": 254,
+          "mean_error": {
+            "title": 1.261100297313211,
+            "original": 1.2255465056698474,
+            "text_masked": 1.2466394418956768,
+            "control_masked": 1.1943944706297804
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.03555379164336373,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03528570256466825,
+              0.1051287325589237
+            ],
+            "videos_with_lower_error": 126
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.05224497126589633,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.011941448482326882,
+              0.11439487295518001
+            ],
+            "videos_with_lower_error": 135
+          }
+        },
+        "Film  Animation": {
+          "videos": 75,
+          "mean_error": {
+            "title": 1.6858945582350877,
+            "original": 1.5599676602303034,
+            "text_masked": 1.659320522062311,
+            "control_masked": 1.540420255868664
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.12592689800478432,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0092088052900064,
+              0.2581882429109682
+            ],
+            "videos_with_lower_error": 47
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.11890026619364721,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.00034230224341731723,
+              0.2365341115123606
+            ],
+            "videos_with_lower_error": 43
+          }
+        },
+        "Gaming": {
+          "videos": 531,
+          "mean_error": {
+            "title": 1.0291545704658496,
+            "original": 1.0260638282859762,
+            "text_masked": 1.032476031592143,
+            "control_masked": 1.0333836470907525
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.0030907421798733368,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04261065549415885,
+              0.048144496723365
+            ],
+            "videos_with_lower_error": 266
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.0009076154986096004,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04456135147594499,
+              0.03994733325781278
+            ],
+            "videos_with_lower_error": 272
+          }
+        },
+        "Howto  Style": {
+          "videos": 144,
+          "mean_error": {
+            "title": 1.270083790486662,
+            "original": 1.2286140859345147,
+            "text_masked": 1.16638871953093,
+            "control_masked": 1.1675376450264077
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.041469704552147185,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05722712279811279,
+              0.1374200059465505
+            ],
+            "videos_with_lower_error": 75
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.0011489254954776956,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08096346175673635,
+              0.0762935775287417
+            ],
+            "videos_with_lower_error": 72
+          }
+        },
+        "Music": {
+          "videos": 209,
+          "mean_error": {
+            "title": 1.3129550269187729,
+            "original": 1.321970223225813,
+            "text_masked": 1.3294038980343066,
+            "control_masked": 1.2709148730318138
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.009015196307040155,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0747271621483697,
+              0.05999116350608324
+            ],
+            "videos_with_lower_error": 96
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.0584890250024925,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.005091801700950293,
+              0.12366666864792557
+            ],
+            "videos_with_lower_error": 119
+          }
+        },
+        "News & Politics": {
+          "videos": 201,
+          "mean_error": {
+            "title": 1.5393542250192997,
+            "original": 1.4928279789642978,
+            "text_masked": 1.462177291643812,
+            "control_masked": 1.4781880947565962
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.046526246055001864,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.047415228832289824,
+              0.13629214965728786
+            ],
+            "videos_with_lower_error": 113
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.01601080311278409,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07996531257093212,
+              0.04822712015625726
+            ],
+            "videos_with_lower_error": 101
+          }
+        },
+        "Nonprofits  Activism": {
+          "videos": 117,
+          "mean_error": {
+            "title": 0.9001948924761916,
+            "original": 0.8884182549586024,
+            "text_masked": 0.894842197042057,
+            "control_masked": 0.9710393504856062
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.011776637517589332,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06293455145505863,
+              0.08902270943349505
+            ],
+            "videos_with_lower_error": 63
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.07619715344354923,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.16572261957858603,
+              0.009233281386964233
+            ],
+            "videos_with_lower_error": 54
+          }
+        },
+        "People  Blogs": {
+          "videos": 1057,
+          "mean_error": {
+            "title": 1.3953544146764236,
+            "original": 1.3609683866239444,
+            "text_masked": 1.3700971527063888,
+            "control_masked": 1.3844150820945826
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.03438602805247942,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0020927132029771615,
+              0.06956542503812056
+            ],
+            "videos_with_lower_error": 550
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.014317929388193998,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.046962472981442814,
+              0.01819069490890713
+            ],
+            "videos_with_lower_error": 522
+          }
+        },
+        "Science  Technology": {
+          "videos": 71,
+          "mean_error": {
+            "title": 1.2494437379419758,
+            "original": 1.1827445323548273,
+            "text_masked": 1.0770514174395676,
+            "control_masked": 1.1542427357717755
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.06669920558714837,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06310878028505995,
+              0.2023169302991111
+            ],
+            "videos_with_lower_error": 39
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.07719131833220809,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.2078638996558427,
+              0.05471989905008103
+            ],
+            "videos_with_lower_error": 32
+          }
+        },
+        "Sports": {
+          "videos": 144,
+          "mean_error": {
+            "title": 1.3351204842670432,
+            "original": 1.1917177358730566,
+            "text_masked": 1.2317323535990141,
+            "control_masked": 1.258603756677817
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.14340274839398667,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.048123798116682236,
+              0.23818540989171977
+            ],
+            "videos_with_lower_error": 82
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.02687140307880271,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10485959148035866,
+              0.04961223408093029
+            ],
+            "videos_with_lower_error": 67
+          }
+        },
+        "Travel  Events": {
+          "videos": 63,
+          "mean_error": {
+            "title": 1.5754015234562047,
+            "original": 1.4550156486781196,
+            "text_masked": 1.5349812507640577,
+            "control_masked": 1.4576326061397593
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.12038587477808503,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.022202909677146807,
+              0.2690767091219295
+            ],
+            "videos_with_lower_error": 37
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.07734864462429823,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05123651002073161,
+              0.20603414479598636
+            ],
+            "videos_with_lower_error": 33
+          }
+        },
+        "news_vs_other": {
+          "news_videos": 201,
+          "other_videos": 2999,
+          "difference_news_minus_other": -0.01972910228886346,
+          "creator_bootstrap_95_percent": [
+            -0.08643710346102168,
+            0.04757015716608801
+          ]
+        }
+      },
+      "repeated": {
+        "all": {
+          "videos": 17985,
+          "mean_error": {
+            "title": 1.5023385927988968,
+            "original": 1.4504892737892403,
+            "text_masked": 1.4633993600432424,
+            "control_masked": 1.4351065053487935
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.051849319009656426,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.032126548598796933,
+              0.07147119422292399
+            ],
+            "videos_with_lower_error": 9640
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.02829285469444907,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.013224950596418547,
+              0.04299551331108135
+            ],
+            "videos_with_lower_error": 9329
+          }
+        },
+        "mask_eligible": {
+          "videos": 11118,
+          "mean_error": {
+            "title": 1.4736414718545408,
+            "original": 1.438169364774481,
+            "text_masked": 1.4533052207312347,
+            "control_masked": 1.4294108239500127
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.035472107080059774,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.011819516974098866,
+              0.05860728600206241
+            ],
+            "videos_with_lower_error": 5850
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.02389439678122203,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0033450370922242824,
+              0.04315916104273218
+            ],
+            "videos_with_lower_error": 5738
+          }
+        },
+        "Autos  Vehicles": {
+          "videos": 204,
+          "mean_error": {
+            "title": 1.484065965507785,
+            "original": 1.2904185289327101,
+            "text_masked": 1.293539398584984,
+            "control_masked": 1.3100367485433997
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.19364743657507474,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.02002416341188943,
+              0.3345494369169293
+            ],
+            "videos_with_lower_error": 127
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.01649734995841573,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.14129648579236628,
+              0.1267137725562812
+            ],
+            "videos_with_lower_error": 100
+          }
+        },
+        "Comedy": {
+          "videos": 164,
+          "mean_error": {
+            "title": 1.4659648534873166,
+            "original": 1.2917694032120002,
+            "text_masked": 1.410791814576301,
+            "control_masked": 1.3226989985186313
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.1741954502753164,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.023118354421520448,
+              0.3212252573301527
+            ],
+            "videos_with_lower_error": 99
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.08809281605766964,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0038274974219096396,
+              0.1788679801095745
+            ],
+            "videos_with_lower_error": 92
+          }
+        },
+        "Education": {
+          "videos": 1146,
+          "mean_error": {
+            "title": 1.347189591453033,
+            "original": 1.3461014684607129,
+            "text_masked": 1.3641427555224832,
+            "control_masked": 1.342891132794459
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.0010881229923200245,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06292644897580035,
+              0.0678005639835532
+            ],
+            "videos_with_lower_error": 572
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.021251622728023875,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03177847017791462,
+              0.07442852631749869
+            ],
+            "videos_with_lower_error": 581
+          }
+        },
+        "Entertainment": {
+          "videos": 113,
+          "mean_error": {
+            "title": 1.2792491604625904,
+            "original": 1.2680608462977705,
+            "text_masked": 1.385004118169157,
+            "control_masked": 1.159960343142311
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.011188314164819678,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1349793549616314,
+              0.1514658318812738
+            ],
+            "videos_with_lower_error": 66
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.22504377502684597,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.09478703003868226,
+              0.35739599613577744
+            ],
+            "videos_with_lower_error": 70
+          }
+        },
+        "Film  Animation": {
+          "videos": 671,
+          "mean_error": {
+            "title": 1.8376821631090965,
+            "original": 1.8367289845013481,
+            "text_masked": 1.90352798510218,
+            "control_masked": 1.79331513140787
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.000953178607748478,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0866931446406059,
+              0.10012551055498166
+            ],
+            "videos_with_lower_error": 335
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.11021285369431005,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.027606637323660543,
+              0.18384726400697207
+            ],
+            "videos_with_lower_error": 402
+          }
+        },
+        "Gaming": {
+          "videos": 129,
+          "mean_error": {
+            "title": 0.9739187386979831,
+            "original": 0.9107947653156868,
+            "text_masked": 0.8476207215751596,
+            "control_masked": 0.8333717533167293
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.06312397338229636,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.18321185381006652,
+              0.3740971204187815
+            ],
+            "videos_with_lower_error": 64
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.014248968258430332,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.14129605856393432,
+              0.14358724439140558
+            ],
+            "videos_with_lower_error": 66
+          }
+        },
+        "Howto  Style": {
+          "videos": 938,
+          "mean_error": {
+            "title": 1.5584048978325091,
+            "original": 1.4185725695936513,
+            "text_masked": 1.4079336945222822,
+            "control_masked": 1.4163154710332977
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.1398323282388581,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.06493098207938547,
+              0.20892621530278752
+            ],
+            "videos_with_lower_error": 589
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.008381776511015487,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04728948125923566,
+              0.02692118598345862
+            ],
+            "videos_with_lower_error": 467
+          }
+        },
+        "Music": {
+          "videos": 713,
+          "mean_error": {
+            "title": 1.6094541497105828,
+            "original": 1.609274541870223,
+            "text_masked": 1.6060296252126343,
+            "control_masked": 1.5590084953825778
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.00017960784035985788,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10917746720547042,
+              0.09219649871152161
+            ],
+            "videos_with_lower_error": 349
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.04702112983005638,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.015852341598292886,
+              0.1096614231855348
+            ],
+            "videos_with_lower_error": 391
+          }
+        },
+        "News & Politics": {
+          "videos": 1600,
+          "mean_error": {
+            "title": 1.3524025992767863,
+            "original": 1.3152658590832125,
+            "text_masked": 1.3058276945953458,
+            "control_masked": 1.3062770976148013
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.03713674019357428,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0005475265640290591,
+              0.07844864958156347
+            ],
+            "videos_with_lower_error": 858
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.0004494030194555387,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.029201453677429746,
+              0.03718443686687221
+            ],
+            "videos_with_lower_error": 792
+          }
+        },
+        "Nonprofits  Activism": {
+          "videos": 425,
+          "mean_error": {
+            "title": 1.619785362123024,
+            "original": 1.6404719800586045,
+            "text_masked": 1.674985827143217,
+            "control_masked": 1.6266755201917118
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.020686617935580347,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.15783021607882053,
+              0.11956792357857811
+            ],
+            "videos_with_lower_error": 187
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.04831030695150525,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0329053423957241,
+              0.12724889177960247
+            ],
+            "videos_with_lower_error": 220
+          }
+        },
+        "People  Blogs": {
+          "videos": 3396,
+          "mean_error": {
+            "title": 1.578834447611816,
+            "original": 1.5535729182690554,
+            "text_masked": 1.5615261451278133,
+            "control_masked": 1.5471296892372113
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.025261529342760308,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02482585458330327,
+              0.07368897565153198
+            ],
+            "videos_with_lower_error": 1747
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.014396455890602296,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03502486887092466,
+              0.05844231409804715
+            ],
+            "videos_with_lower_error": 1726
+          }
+        },
+        "Pets  Animals": {
+          "videos": 77,
+          "mean_error": {
+            "title": 0.8832281090091859,
+            "original": 0.9928360303005477,
+            "text_masked": 0.9199057628254176,
+            "control_masked": 0.9301953687140108
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.10960792129136132,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.27871233060774625,
+              0.13381896605217516
+            ],
+            "videos_with_lower_error": 31
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.010289605888593146,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.19287932376269176,
+              0.14936229930651507
+            ],
+            "videos_with_lower_error": 43
+          }
+        },
+        "Science  Technology": {
+          "videos": 307,
+          "mean_error": {
+            "title": 1.099334959714897,
+            "original": 1.1652395741723234,
+            "text_masked": 1.157626777538031,
+            "control_masked": 1.1021538538200248
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.06590461445742632,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1971350846057649,
+              0.05496505264943834
+            ],
+            "videos_with_lower_error": 144
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.05547292371800612,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.019122651258146613,
+              0.11912879210148425
+            ],
+            "videos_with_lower_error": 155
+          }
+        },
+        "Sports": {
+          "videos": 1010,
+          "mean_error": {
+            "title": 1.2154531001196118,
+            "original": 1.16985162409662,
+            "text_masked": 1.2254692398627642,
+            "control_masked": 1.2071923617570555
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.04560147602299206,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.01704230761770787,
+              0.10706224302227892
+            ],
+            "videos_with_lower_error": 542
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.01827687810570877,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05926833061179019,
+              0.08718972299078437
+            ],
+            "videos_with_lower_error": 512
+          }
+        },
+        "Travel  Events": {
+          "videos": 225,
+          "mean_error": {
+            "title": 1.4987207225563917,
+            "original": 1.3657338873163716,
+            "text_masked": 1.4326534810456435,
+            "control_masked": 1.4329370402940838
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.13298683524002008,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.03748533458052796,
+              0.32837689602390646
+            ],
+            "videos_with_lower_error": 140
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.000283559248439968,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.13800190528692013,
+              0.037930349223990474
+            ],
+            "videos_with_lower_error": 121
+          }
+        },
+        "news_vs_other": {
+          "news_videos": 1600,
+          "other_videos": 9518,
+          "difference_news_minus_other": -0.028436054442522927,
+          "creator_bootstrap_95_percent": [
+            -0.06499374562750841,
+            0.015278769550850444
+          ]
+        },
+        "swap_control": {
+          "weighting": "equal weight per creator, target within creator, and donor within target",
+          "original_over_same_creator": {
+            "videos": 17985,
+            "donor_pairs": 347578,
+            "mean_log_error_reduction": 0.0032965712370864103,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0013205039523838424,
+              0.008023298374307842
+            ],
+            "videos_with_lower_error": 9345
+          },
+          "same_over_other_creator": {
+            "mean_absolute_similarity_gap": 0.008904068245710661,
+            "videos": 17771,
+            "donor_pairs": 321049,
+            "mean_log_error_reduction": 0.10007247652455992,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.08485708394384356,
+              0.11558200964271059
+            ],
+            "videos_with_lower_error": 10753
+          },
+          "similarity_gap_at_most_0_005": {
+            "videos": 17060,
+            "donor_pairs": 259864,
+            "mean_log_error_reduction": 0.09745548878787902,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0812934089722863,
+              0.11378090650806788
+            ],
+            "videos_with_lower_error": 10276
+          }
+        }
+      }
+    },
+    "683": {
+      "fresh": {
+        "all": {
+          "videos": 5000,
+          "mean_error": {
+            "title": 1.3039607866619267,
+            "original": 1.2769937911615317,
+            "text_masked": 1.2840866171302026,
+            "control_masked": 1.2805056394714285
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.026966995500394785,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.00929641122365317,
+              0.04412467595823854
+            ],
+            "videos_with_lower_error": 2576
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.0035809776587737885,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.010498542326361644,
+              0.017742514105199163
+            ],
+            "videos_with_lower_error": 2499
+          }
+        },
+        "mask_eligible": {
+          "videos": 3200,
+          "mean_error": {
+            "title": 1.297121940464526,
+            "original": 1.264300521635585,
+            "text_masked": 1.275816490713014,
+            "control_masked": 1.2691590569071645
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.032821418828941115,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.011081727576801332,
+              0.05388973864475821
+            ],
+            "videos_with_lower_error": 1650
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.006657433805849164,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.011643602393811589,
+              0.02476732799987244
+            ],
+            "videos_with_lower_error": 1596
+          }
+        },
+        "Autos  Vehicles": {
+          "videos": 50,
+          "mean_error": {
+            "title": 1.1394216402443544,
+            "original": 0.9723348109886965,
+            "text_masked": 1.145900146259322,
+            "control_masked": 0.9954711772989736
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.167086829255658,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.03525998815111438,
+              0.30276576370935193
+            ],
+            "videos_with_lower_error": 28
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.15042896896034827,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0045179432403421715,
+              0.2999512871039754
+            ],
+            "videos_with_lower_error": 32
+          }
+        },
+        "Education": {
+          "videos": 238,
+          "mean_error": {
+            "title": 1.3362003187661955,
+            "original": 1.2729826845806547,
+            "text_masked": 1.2990818546067633,
+            "control_masked": 1.2669038464763143
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.0632176341855407,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.006442539088913267,
+              0.13320873184173282
+            ],
+            "videos_with_lower_error": 130
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.03217800813044898,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03297854672738375,
+              0.09628302679274453
+            ],
+            "videos_with_lower_error": 125
+          }
+        },
+        "Entertainment": {
+          "videos": 254,
+          "mean_error": {
+            "title": 1.2736744336669203,
+            "original": 1.1713929969831485,
+            "text_masked": 1.2329478053446703,
+            "control_masked": 1.160592278226528
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.10228143668377196,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.020525580519413347,
+              0.182689484743362
+            ],
+            "videos_with_lower_error": 147
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.07235552711814205,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.006645278980760957,
+              0.13879038865179935
+            ],
+            "videos_with_lower_error": 140
+          }
+        },
+        "Film  Animation": {
+          "videos": 75,
+          "mean_error": {
+            "title": 1.6697666260564799,
+            "original": 1.5072061940326356,
+            "text_masked": 1.5926348044243315,
+            "control_masked": 1.5540903702734639
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.1625604320238445,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.002675303096234754,
+              0.3249477948132619
+            ],
+            "videos_with_lower_error": 45
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.03854443415086799,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07734994135861269,
+              0.159022356738631
+            ],
+            "videos_with_lower_error": 40
+          }
+        },
+        "Gaming": {
+          "videos": 531,
+          "mean_error": {
+            "title": 1.0358830167457929,
+            "original": 1.0274563397865026,
+            "text_masked": 1.0374764326467825,
+            "control_masked": 1.0438537522917537
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.008426676959290105,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.037780113100743896,
+              0.05737669410636471
+            ],
+            "videos_with_lower_error": 256
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.006377319644971312,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04981751394125284,
+              0.036186907219303434
+            ],
+            "videos_with_lower_error": 246
+          }
+        },
+        "Howto  Style": {
+          "videos": 144,
+          "mean_error": {
+            "title": 1.2813475194115047,
+            "original": 1.2000808976621324,
+            "text_masked": 1.20446239724364,
+            "control_masked": 1.1614914992557261
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.08126662174937199,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.008605927897336994,
+              0.1698506976336957
+            ],
+            "videos_with_lower_error": 76
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.04297089798791351,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.038173717518644706,
+              0.12404979808665549
+            ],
+            "videos_with_lower_error": 71
+          }
+        },
+        "Music": {
+          "videos": 209,
+          "mean_error": {
+            "title": 1.3067274292831699,
+            "original": 1.326250692244252,
+            "text_masked": 1.381857087360855,
+            "control_masked": 1.3451276708277358
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.019523262961082102,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09254050182123787,
+              0.05499353234164013
+            ],
+            "videos_with_lower_error": 96
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.036729416533119494,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02845495038950795,
+              0.10372582702211222
+            ],
+            "videos_with_lower_error": 101
+          }
+        },
+        "News & Politics": {
+          "videos": 201,
+          "mean_error": {
+            "title": 1.5653241140969352,
+            "original": 1.4921339877515913,
+            "text_masked": 1.4464553058531489,
+            "control_masked": 1.4733665505610034
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.07319012634534389,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02592406079336132,
+              0.16749293886479236
+            ],
+            "videos_with_lower_error": 104
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.026911244707854755,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.101503612777562,
+              0.04912496326755825
+            ],
+            "videos_with_lower_error": 94
+          }
+        },
+        "Nonprofits  Activism": {
+          "videos": 117,
+          "mean_error": {
+            "title": 0.8791185293310623,
+            "original": 0.902192538726486,
+            "text_masked": 0.9054373393536289,
+            "control_masked": 0.921703593411414
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.023074009395423922,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.11771549719413504,
+              0.0727516643785715
+            ],
+            "videos_with_lower_error": 59
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.016266254057785125,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.11315642296020509,
+              0.08066732045684512
+            ],
+            "videos_with_lower_error": 58
+          }
+        },
+        "People  Blogs": {
+          "videos": 1057,
+          "mean_error": {
+            "title": 1.3864668257204729,
+            "original": 1.387029339393963,
+            "text_masked": 1.3753604721590686,
+            "control_masked": 1.3927553855322712
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.0005625136734901307,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04020770426273007,
+              0.037409701418748845
+            ],
+            "videos_with_lower_error": 542
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.01739491337320255,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05030769940962856,
+              0.01493426076179804
+            ],
+            "videos_with_lower_error": 518
+          }
+        },
+        "Science  Technology": {
+          "videos": 71,
+          "mean_error": {
+            "title": 1.1528161483799602,
+            "original": 1.1558721085855252,
+            "text_masked": 1.1926631827618057,
+            "control_masked": 1.1488441615593707
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.0030559602055650454,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1497116873990122,
+              0.1481746338220986
+            ],
+            "videos_with_lower_error": 34
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.043819021202434714,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05819936150693666,
+              0.14676628950729012
+            ],
+            "videos_with_lower_error": 41
+          }
+        },
+        "Sports": {
+          "videos": 144,
+          "mean_error": {
+            "title": 1.3530850655643425,
+            "original": 1.26147943701203,
+            "text_masked": 1.2546308582798875,
+            "control_masked": 1.2574778919006475
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.09160562855231305,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.010064427846339326,
+              0.19334752460097834
+            ],
+            "videos_with_lower_error": 79
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.002847033620759976,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09318233927174191,
+              0.08691712013497672
+            ],
+            "videos_with_lower_error": 79
+          }
+        },
+        "Travel  Events": {
+          "videos": 63,
+          "mean_error": {
+            "title": 1.5397752941670169,
+            "original": 1.4808109379034204,
+            "text_masked": 1.5041803208120494,
+            "control_masked": 1.4998367399933785
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.0589643562635963,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07753336026022883,
+              0.19356256391040455
+            ],
+            "videos_with_lower_error": 32
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.0043435808186709085,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.12213133439489575,
+              0.12560949433652366
+            ],
+            "videos_with_lower_error": 31
+          }
+        },
+        "news_vs_other": {
+          "news_videos": 201,
+          "other_videos": 2999,
+          "difference_news_minus_other": -0.03581852992459238,
+          "creator_bootstrap_95_percent": [
+            -0.11195166101604906,
+            0.04180692642289716
+          ]
+        }
+      },
+      "repeated": {
+        "all": {
+          "videos": 17985,
+          "mean_error": {
+            "title": 1.5046931755695419,
+            "original": 1.4564502714610492,
+            "text_masked": 1.4385774160494267,
+            "control_masked": 1.4480379241516834
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.04824290410849264,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.024874466613499034,
+              0.07106370278247709
+            ],
+            "videos_with_lower_error": 9468
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.009460508102256916,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.026201851710880766,
+              0.006989286901012864
+            ],
+            "videos_with_lower_error": 8884
+          }
+        },
+        "mask_eligible": {
+          "videos": 11118,
+          "mean_error": {
+            "title": 1.4727025607079776,
+            "original": 1.4480969650834454,
+            "text_masked": 1.4261978111566862,
+            "control_masked": 1.4444564042674195
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.024605595624532094,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0032592707932673362,
+              0.051788273299543344
+            ],
+            "videos_with_lower_error": 5710
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.018258593110733384,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04256492845141966,
+              0.00504317212357504
+            ],
+            "videos_with_lower_error": 5408
+          }
+        },
+        "Autos  Vehicles": {
+          "videos": 204,
+          "mean_error": {
+            "title": 1.4242549454571405,
+            "original": 1.3380111946164788,
+            "text_masked": 1.2952588297768697,
+            "control_masked": 1.3317013233472879
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.08624375084066188,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.057632687479897034,
+              0.2246919725890553
+            ],
+            "videos_with_lower_error": 111
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.0364424935704182,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.2095302445863307,
+              0.15733139851599745
+            ],
+            "videos_with_lower_error": 98
+          }
+        },
+        "Comedy": {
+          "videos": 164,
+          "mean_error": {
+            "title": 1.408910775039912,
+            "original": 1.393660855390203,
+            "text_masked": 1.3116672081762755,
+            "control_masked": 1.3837696370017145
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.015249919649709218,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1604783798572425,
+              0.20646689371968238
+            ],
+            "videos_with_lower_error": 82
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.07210242882543909,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.24338501965732115,
+              0.08710342790718534
+            ],
+            "videos_with_lower_error": 78
+          }
+        },
+        "Education": {
+          "videos": 1146,
+          "mean_error": {
+            "title": 1.3475656717262718,
+            "original": 1.3641519327822977,
+            "text_masked": 1.3229693365736337,
+            "control_masked": 1.3534463748654981
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.016586261056026255,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09796856140666535,
+              0.060368945173479266
+            ],
+            "videos_with_lower_error": 539
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.030477038291864527,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0742616270249749,
+              0.01282525420782783
+            ],
+            "videos_with_lower_error": 545
+          }
+        },
+        "Entertainment": {
+          "videos": 113,
+          "mean_error": {
+            "title": 1.2304421824953318,
+            "original": 1.2166653235976181,
+            "text_masked": 1.3463695568240195,
+            "control_masked": 1.193809863291458
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.01377685889771411,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.13115107693488362,
+              0.1930917091974633
+            ],
+            "videos_with_lower_error": 53
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.15255969353256185,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.038465882370679064,
+              0.2858412577264094
+            ],
+            "videos_with_lower_error": 64
+          }
+        },
+        "Film  Animation": {
+          "videos": 671,
+          "mean_error": {
+            "title": 1.8231325484837002,
+            "original": 1.8315050727154207,
+            "text_masked": 1.8290946941551467,
+            "control_masked": 1.8148400219460485
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.008372524231720297,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09470690479551475,
+              0.07609898816272838
+            ],
+            "videos_with_lower_error": 329
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.014254672209098098,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09043407134602477,
+              0.1113821550299932
+            ],
+            "videos_with_lower_error": 359
+          }
+        },
+        "Gaming": {
+          "videos": 129,
+          "mean_error": {
+            "title": 0.898102388172181,
+            "original": 0.6874775996029863,
+            "text_masked": 0.9505791421792363,
+            "control_masked": 0.7898849612503365
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.21062478856919464,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.015271156546558662,
+              0.4545274571229587
+            ],
+            "videos_with_lower_error": 84
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.16069418092889978,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.11866614523386948,
+              0.47230241693709196
+            ],
+            "videos_with_lower_error": 76
+          }
+        },
+        "Howto  Style": {
+          "videos": 938,
+          "mean_error": {
+            "title": 1.540203308098111,
+            "original": 1.455656420222222,
+            "text_masked": 1.356118385433525,
+            "control_masked": 1.4582027454782134
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.08454688787588927,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.023448558546222832,
+              0.1408921508075843
+            ],
+            "videos_with_lower_error": 529
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.10208436004468845,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.18154939181122914,
+              -0.02633474945049925
+            ],
+            "videos_with_lower_error": 401
+          }
+        },
+        "Music": {
+          "videos": 713,
+          "mean_error": {
+            "title": 1.6907369119165427,
+            "original": 1.5365291246355837,
+            "text_masked": 1.5826072258178618,
+            "control_masked": 1.5979767201604564
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.15420778728095905,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.07061906933673975,
+              0.2471961567791723
+            ],
+            "videos_with_lower_error": 432
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.01536949434259428,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08032900299057706,
+              0.05154819623824312
+            ],
+            "videos_with_lower_error": 329
+          }
+        },
+        "News & Politics": {
+          "videos": 1600,
+          "mean_error": {
+            "title": 1.3350795649517846,
+            "original": 1.3136440162743042,
+            "text_masked": 1.3270087913632622,
+            "control_masked": 1.3114071054104286
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.02143554867748023,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02712260103949612,
+              0.07301517635155523
+            ],
+            "videos_with_lower_error": 820
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.015601685952833608,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.028233192512080275,
+              0.058206892403761895
+            ],
+            "videos_with_lower_error": 822
+          }
+        },
+        "Nonprofits  Activism": {
+          "videos": 425,
+          "mean_error": {
+            "title": 1.6502101318486462,
+            "original": 1.6428977139959668,
+            "text_masked": 1.6073084443306471,
+            "control_masked": 1.5829529409818042
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.007312417852679754,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.17695851704979199,
+              0.20138767244983707
+            ],
+            "videos_with_lower_error": 193
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.024355503348842743,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06084674300466337,
+              0.10180440179574762
+            ],
+            "videos_with_lower_error": 211
+          }
+        },
+        "People  Blogs": {
+          "videos": 3396,
+          "mean_error": {
+            "title": 1.5747773120577595,
+            "original": 1.5568949666583711,
+            "text_masked": 1.5398328812686761,
+            "control_masked": 1.5620724410930236
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.01788234539938815,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03595779671085458,
+              0.06755454388527658
+            ],
+            "videos_with_lower_error": 1735
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.02223955982434749,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06927676757865844,
+              0.020424247468741615
+            ],
+            "videos_with_lower_error": 1665
+          }
+        },
+        "Pets  Animals": {
+          "videos": 77,
+          "mean_error": {
+            "title": 0.8386488966957811,
+            "original": 0.969023946746225,
+            "text_masked": 0.9078899375041848,
+            "control_masked": 0.9749874409852909
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.13037505005044384,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.3385013078784971,
+              0.06851310472954583
+            ],
+            "videos_with_lower_error": 31
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.06709750348110599,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.22595631905004035,
+              0.07815006823926633
+            ],
+            "videos_with_lower_error": 36
+          }
+        },
+        "Science  Technology": {
+          "videos": 307,
+          "mean_error": {
+            "title": 1.0892639055182565,
+            "original": 1.1503632928871943,
+            "text_masked": 1.1216976330125852,
+            "control_masked": 1.1414782054742996
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.061099387368937955,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1859304635975152,
+              0.048072649301914724
+            ],
+            "videos_with_lower_error": 156
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.019780572461714333,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10864101729609132,
+              0.06267062884077756
+            ],
+            "videos_with_lower_error": 146
+          }
+        },
+        "Sports": {
+          "videos": 1010,
+          "mean_error": {
+            "title": 1.2496838556382788,
+            "original": 1.2164330184388368,
+            "text_masked": 1.2099021124930627,
+            "control_masked": 1.1874371218196114
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": 0.033250837199441885,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06969952862033003,
+              0.13290425914592166
+            ],
+            "videos_with_lower_error": 534
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": 0.022464990673451146,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05950087753103551,
+              0.10538556294329592
+            ],
+            "videos_with_lower_error": 509
+          }
+        },
+        "Travel  Events": {
+          "videos": 225,
+          "mean_error": {
+            "title": 1.4781918147150834,
+            "original": 1.66844271290865,
+            "text_masked": 1.2738254345568525,
+            "control_masked": 1.5443682089157265
+          },
+          "original_over_title": {
+            "mean_log_error_reduction": -0.19025089819356666,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.36242755282306005,
+              0.3138719523531264
+            ],
+            "videos_with_lower_error": 82
+          },
+          "extra_error_when_masking_text": {
+            "mean_log_error_reduction": -0.270542774358874,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.33996361921251333,
+              -0.038018637791513946
+            ],
+            "videos_with_lower_error": 69
+          }
+        },
+        "news_vs_other": {
+          "news_videos": 1600,
+          "other_videos": 9518,
+          "difference_news_minus_other": 0.03955227806563751,
+          "creator_bootstrap_95_percent": [
+            -0.012477568356029629,
+            0.09064335896354561
+          ]
+        },
+        "swap_control": {
+          "weighting": "equal weight per creator, target within creator, and donor within target",
+          "original_over_same_creator": {
+            "videos": 17985,
+            "donor_pairs": 347578,
+            "mean_log_error_reduction": 0.007768657213254098,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0032246701364411078,
+              0.012416978640650507
+            ],
+            "videos_with_lower_error": 9449
+          },
+          "same_over_other_creator": {
+            "mean_absolute_similarity_gap": 0.008904068245710661,
+            "videos": 17771,
+            "donor_pairs": 321049,
+            "mean_log_error_reduction": 0.09806873345641652,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.08304048616131997,
+              0.11339440848360141
+            ],
+            "videos_with_lower_error": 10861
+          },
+          "similarity_gap_at_most_0_005": {
+            "videos": 17060,
+            "donor_pairs": 259864,
+            "mean_log_error_reduction": 0.09786738185086898,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.08173522982645645,
+              0.11449270498911811
+            ],
+            "videos_with_lower_error": 10372
+          }
+        }
+      }
+    }
+  }
+}

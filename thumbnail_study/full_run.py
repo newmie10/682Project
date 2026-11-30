@@ -61,7 +61,7 @@ def fit_preprocessing(rows, train, title, image):
     }
 
 
-def transform_features(preprocessing, rows, title, image):
+def transform_text_features(preprocessing, rows, title):
     titles, categories, subscribers, lengths = basic_features(rows)
     metadata = np.column_stack(
         (
@@ -77,6 +77,11 @@ def transform_features(preprocessing, rows, title, image):
             preprocessing["clip_title"].transform(normalize(title)),
         )
     ).astype(np.float32)
+    return metadata, text
+
+
+def transform_features(preprocessing, rows, title, image):
+    metadata, text = transform_text_features(preprocessing, rows, title)
     image = preprocessing["clip_image"].transform(normalize(image))
     return dict(
         zip(

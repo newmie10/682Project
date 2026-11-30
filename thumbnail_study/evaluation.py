@@ -31,16 +31,26 @@ def thumbnail_gain(test, actual, predictions, reference, challenger):
     target = np.log1p(actual)
     reference_error = np.abs(target - np.log1p(predictions[reference]))
     challenger_error = np.abs(target - np.log1p(predictions[challenger]))
-    gain = reference_error - challenger_error
+    return paired_error_gain(test, reference_error - challenger_error)
+
+
+def paired_error_gain(test, gain, *, equal_creator_weight=False):
+    """Compare per-video errors with a creator-clustered interval."""
     _, uploader = np.unique([row["handle"] for row in test], return_inverse=True)
     counts = np.bincount(uploader)
     gain_sums = np.bincount(uploader, weights=gain)
     draws = np.random.default_rng(SEED).integers(
         len(counts), size=(10_000, len(counts))
     )
-    bootstrap = gain_sums[draws].sum(axis=1) / counts[draws].sum(axis=1)
+    if equal_creator_weight:
+        creator_means = gain_sums / counts
+        estimate = creator_means.mean()
+        bootstrap = creator_means[draws].mean(axis=1)
+    else:
+        estimate = gain.mean()
+        bootstrap = gain_sums[draws].sum(axis=1) / counts[draws].sum(axis=1)
     return {
-        "mean_log_error_reduction": float(gain.mean()),
+        "mean_log_error_reduction": float(estimate),
         "fixed_predictions_uploader_bootstrap_95_percent": np.quantile(
             bootstrap, [0.025, 0.975]
         ).tolist(),

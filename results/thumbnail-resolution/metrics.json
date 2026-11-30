@@ -1,0 +1,2240 @@
+{
+  "manifest_sha256": "b430b1d872dd30d3864d984ff740265c3e2ec3af8210c794f3bbf2a56a23bd47",
+  "split_counts": {
+    "train": 132769,
+    "validation": 2500,
+    "test": 5000
+  },
+  "encoder_sha256": "70c2ec4887a2d1ce3147b3802673f8035c36767c7dc6e2fd8229ae30a5b06826",
+  "resolution_pixels": [
+    32,
+    64,
+    224
+  ],
+  "baseline": {
+    "predictions.csv": "fc45690cb72aae0570174e997dfcd735a4af89cef9cce69f5c0ccd0c5d211204",
+    "preprocessing.joblib": "ff9462125413b161984b87752104c9c47464a5fc5ea247027df9c13fadcfc1fb"
+  },
+  "device": "cuda",
+  "seeds": [
+    682,
+    683
+  ],
+  "day": 30,
+  "train_batch": 512,
+  "epochs": 25,
+  "results": {
+    "682": {
+      "overall": {
+        "videos": 5000,
+        "creators": 4607,
+        "metrics": {
+          "title_metadata": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.2751017995779468,
+            "within_2x_fraction": 0.3544,
+            "smtpd_day30_popularity_mae": 1.535294556800855,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 618.6452792298015,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 78,
+            "both_above_100k": 47
+          },
+          "resnet_32": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.2550363142227314,
+            "within_2x_fraction": 0.3666,
+            "smtpd_day30_popularity_mae": 1.5100986148656288,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 654.3834552211657,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 79,
+            "both_above_100k": 49
+          },
+          "resnet_64": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.252513288229526,
+            "within_2x_fraction": 0.359,
+            "smtpd_day30_popularity_mae": 1.505135796954223,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 624.31577141615,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 82,
+            "both_above_100k": 49
+          },
+          "resnet_224": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.243368842581067,
+            "within_2x_fraction": 0.365,
+            "smtpd_day30_popularity_mae": 1.4962698913348462,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 622.1172529913135,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 74,
+            "both_above_100k": 48
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.020065485355215476,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.004794225625845633,
+              0.03517597382273806
+            ],
+            "videos_with_lower_error": 2560
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.02258851134842085,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.007440307001452916,
+              0.037497012075305806
+            ],
+            "videos_with_lower_error": 2572
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.03173295699687986,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.016281498673459294,
+              0.04671577297234333
+            ],
+            "videos_with_lower_error": 2595
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.01166747164166439,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0044793352644363635,
+              0.027435505018433372
+            ],
+            "videos_with_lower_error": 2544
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.009144445648459018,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0067489486956981,
+              0.024489431071991228
+            ],
+            "videos_with_lower_error": 2545
+          }
+        }
+      },
+      "News & Politics": {
+        "videos": 281,
+        "creators": 212,
+        "metrics": {
+          "title_metadata": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.4758256236539846,
+            "within_2x_fraction": 0.28113879003558717,
+            "smtpd_day30_popularity_mae": 1.986070745053457,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 3735.5884933592433,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.465712359269607,
+            "within_2x_fraction": 0.29537366548042704,
+            "smtpd_day30_popularity_mae": 1.9780267518842607,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 4389.5588542634,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 5,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.467773213052362,
+            "within_2x_fraction": 0.298932384341637,
+            "smtpd_day30_popularity_mae": 1.9660960349296288,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 5421.7075892100875,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 3,
+            "both_above_100k": 0
+          },
+          "resnet_224": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.4807799579175513,
+            "within_2x_fraction": 0.24555160142348753,
+            "smtpd_day30_popularity_mae": 1.9904177442734579,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 4225.581335278925,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.010113264384377159,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06612325683985443,
+              0.08652489901779922
+            ],
+            "videos_with_lower_error": 143
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.008052410601622399,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.061360356173771335,
+              0.07748767953460375
+            ],
+            "videos_with_lower_error": 152
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": -0.00495433426356694,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08002579127976062,
+              0.06661701384363589
+            ],
+            "videos_with_lower_error": 143
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.015067598647944103,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09082008327891475,
+              0.05423592968269875
+            ],
+            "videos_with_lower_error": 134
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.013006744865189343,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08152498023266777,
+              0.05120522428314576
+            ],
+            "videos_with_lower_error": 130
+          }
+        }
+      },
+      "People  Blogs": {
+        "videos": 1762,
+        "creators": 1645,
+        "metrics": {
+          "title_metadata": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.361869489620492,
+            "within_2x_fraction": 0.33030646992054485,
+            "smtpd_day30_popularity_mae": 1.4921209953081493,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 254.327056078093,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 9,
+            "both_above_100k": 3
+          },
+          "resnet_32": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.3329929096789939,
+            "within_2x_fraction": 0.33825198637911463,
+            "smtpd_day30_popularity_mae": 1.4598171051870281,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 275.34319848235856,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 14,
+            "both_above_100k": 8
+          },
+          "resnet_64": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.3256070627021954,
+            "within_2x_fraction": 0.3376844494892168,
+            "smtpd_day30_popularity_mae": 1.4506096832759445,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 245.56564109226457,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 14,
+            "both_above_100k": 7
+          },
+          "resnet_224": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.3138852851723637,
+            "within_2x_fraction": 0.34335981838819524,
+            "smtpd_day30_popularity_mae": 1.43729288824055,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 269.3215849242689,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 10,
+            "both_above_100k": 6
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.028876579941498063,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.002692497244008268,
+              0.05541579259340103
+            ],
+            "videos_with_lower_error": 916
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.036262426918296446,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.00976845643182552,
+              0.06289189507471707
+            ],
+            "videos_with_lower_error": 910
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.04798420444812799,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.0205073552287458,
+              0.075748443156197
+            ],
+            "videos_with_lower_error": 937
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.019107624506629922,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.010677124567282294,
+              0.04751737226797972
+            ],
+            "videos_with_lower_error": 912
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.01172177752983155,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.01895809229361634,
+              0.04095356926467641
+            ],
+            "videos_with_lower_error": 902
+          }
+        }
+      },
+      "Education": {
+        "videos": 453,
+        "creators": 403,
+        "metrics": {
+          "title_metadata": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2945535651600388,
+            "within_2x_fraction": 0.3333333333333333,
+            "smtpd_day30_popularity_mae": 1.6650926685918084,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2229.1711758492806,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          },
+          "resnet_32": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2038175207491473,
+            "within_2x_fraction": 0.36644591611479027,
+            "smtpd_day30_popularity_mae": 1.5482717511075552,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2115.1262040162783,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2635752167304597,
+            "within_2x_fraction": 0.34216335540838855,
+            "smtpd_day30_popularity_mae": 1.6230954011269227,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2407.4780599886367,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2388610684542787,
+            "within_2x_fraction": 0.37969094922737306,
+            "smtpd_day30_popularity_mae": 1.592864524933256,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2296.750804281223,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.0907360444108914,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.03696480739990681,
+              0.14434486106703223
+            ],
+            "videos_with_lower_error": 247
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.030978348429579007,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.019899252879776504,
+              0.08296197661990277
+            ],
+            "videos_with_lower_error": 235
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.05569249670575999,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.008119178290183098,
+              0.10332783770664128
+            ],
+            "videos_with_lower_error": 243
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.0350435477051314,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08631392310122357,
+              0.016625994281906496
+            ],
+            "videos_with_lower_error": 231
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.024714148276180986,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.023650544867010185,
+              0.0728088652679299
+            ],
+            "videos_with_lower_error": 229
+          }
+        }
+      },
+      "Gaming": {
+        "videos": 772,
+        "creators": 740,
+        "metrics": {
+          "title_metadata": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.0447546350813266,
+            "within_2x_fraction": 0.422279792746114,
+            "smtpd_day30_popularity_mae": 1.1755243448153296,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 138.82715985798723,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 12,
+            "both_above_100k": 8
+          },
+          "resnet_32": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.0654013862475913,
+            "within_2x_fraction": 0.42487046632124353,
+            "smtpd_day30_popularity_mae": 1.19642444621229,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 146.60278169266857,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 14,
+            "both_above_100k": 8
+          },
+          "resnet_64": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.040577902212133,
+            "within_2x_fraction": 0.4261658031088083,
+            "smtpd_day30_popularity_mae": 1.1690105729798053,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 138.91524166969424,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 13,
+            "both_above_100k": 8
+          },
+          "resnet_224": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.069196295051709,
+            "within_2x_fraction": 0.4209844559585492,
+            "smtpd_day30_popularity_mae": 1.207199582887302,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 158.12366337044426,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 14,
+            "both_above_100k": 8
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.020646751166264757,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.055263043456007604,
+              0.013361156080542782
+            ],
+            "videos_with_lower_error": 376
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.0041767328691935885,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.029869856322964117,
+              0.0395000624048997
+            ],
+            "videos_with_lower_error": 388
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": -0.024441659970382484,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05754466800428978,
+              0.010087031654334638
+            ],
+            "videos_with_lower_error": 367
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.003794908804117731,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03920283755104037,
+              0.03214752405665136
+            ],
+            "videos_with_lower_error": 393
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.02861839283957607,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06303477102542415,
+              0.005205902304127242
+            ],
+            "videos_with_lower_error": 375
+          }
+        }
+      },
+      "Howto  Style": {
+        "videos": 235,
+        "creators": 215,
+        "metrics": {
+          "title_metadata": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2674688886043906,
+            "within_2x_fraction": 0.30638297872340425,
+            "smtpd_day30_popularity_mae": 1.6160328603571512,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1069.7588226358635,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 2,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2232966232684364,
+            "within_2x_fraction": 0.3574468085106383,
+            "smtpd_day30_popularity_mae": 1.565248314110322,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1053.1497005607707,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          },
+          "resnet_64": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2248061829077688,
+            "within_2x_fraction": 0.34893617021276596,
+            "smtpd_day30_popularity_mae": 1.5673743375368232,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1104.0075649333771,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2472632026447399,
+            "within_2x_fraction": 0.30638297872340425,
+            "smtpd_day30_popularity_mae": 1.5891576809955283,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1042.4733949896345,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.04417226533595402,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03370452059733347,
+              0.12260818356475874
+            ],
+            "videos_with_lower_error": 122
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.04266270569662177,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.026451040141786304,
+              0.11159691688922187
+            ],
+            "videos_with_lower_error": 120
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.02020568595965069,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05084366131291214,
+              0.09155897463470959
+            ],
+            "videos_with_lower_error": 120
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.02396657937630333,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10146952705317257,
+              0.052951436740192065
+            ],
+            "videos_with_lower_error": 113
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.022457019736971083,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08844926252989067,
+              0.04261882256118924
+            ],
+            "videos_with_lower_error": 115
+          }
+        }
+      },
+      "Music": {
+        "videos": 297,
+        "creators": 266,
+        "metrics": {
+          "title_metadata": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.3243293290227247,
+            "within_2x_fraction": 0.32323232323232326,
+            "smtpd_day30_popularity_mae": 1.697370815042046,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 340.9267845603043,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 4,
+            "both_above_100k": 3
+          },
+          "resnet_32": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.3359851569100125,
+            "within_2x_fraction": 0.3400673400673401,
+            "smtpd_day30_popularity_mae": 1.7044024541143237,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 331.6691513400362,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 6,
+            "both_above_100k": 3
+          },
+          "resnet_64": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.3180471755502376,
+            "within_2x_fraction": 0.32323232323232326,
+            "smtpd_day30_popularity_mae": 1.678584600328939,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 302.86346844979664,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 3,
+            "both_above_100k": 2
+          },
+          "resnet_224": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.2834166200853314,
+            "within_2x_fraction": 0.37373737373737376,
+            "smtpd_day30_popularity_mae": 1.6385593927479438,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 343.43030613663325,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 1,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.011655827887287843,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06933495300170561,
+              0.04523269743659342
+            ],
+            "videos_with_lower_error": 146
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.006282153472487216,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05054517727539739,
+              0.06405254639735553
+            ],
+            "videos_with_lower_error": 143
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.04091270893739332,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.015392938771628409,
+              0.09792914529818596
+            ],
+            "videos_with_lower_error": 148
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.05256853682468116,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.00584672236464628,
+              0.11283794597415925
+            ],
+            "videos_with_lower_error": 150
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.0346305554649061,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.021991829993523206,
+              0.08855850849116993
+            ],
+            "videos_with_lower_error": 163
+          }
+        }
+      },
+      "Entertainment": {
+        "videos": 391,
+        "creators": 381,
+        "metrics": {
+          "title_metadata": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2510863551362694,
+            "within_2x_fraction": 0.3734015345268542,
+            "smtpd_day30_popularity_mae": 1.6523433610468432,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2657.0583218301654,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 11,
+            "both_above_100k": 6
+          },
+          "resnet_32": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2810926169876207,
+            "within_2x_fraction": 0.36061381074168797,
+            "smtpd_day30_popularity_mae": 1.6917572950455289,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2374.6366514719516,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 11,
+            "both_above_100k": 9
+          },
+          "resnet_64": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2572724247151534,
+            "within_2x_fraction": 0.36061381074168797,
+            "smtpd_day30_popularity_mae": 1.6609936474718971,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2677.264552670301,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 13,
+            "both_above_100k": 8
+          },
+          "resnet_224": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.218016482448073,
+            "within_2x_fraction": 0.37595907928388744,
+            "smtpd_day30_popularity_mae": 1.6071266094256658,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2928.30531572788,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 16,
+            "both_above_100k": 10
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.030006261851351242,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08121146399931392,
+              0.02213207212014162
+            ],
+            "videos_with_lower_error": 186
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.006186069578883819,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.058882206904775636,
+              0.04555574314032571
+            ],
+            "videos_with_lower_error": 207
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.03306987268819632,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.021158235890476065,
+              0.08751144262175371
+            ],
+            "videos_with_lower_error": 203
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.06307613453954755,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.014971721266470455,
+              0.11180921618882998
+            ],
+            "videos_with_lower_error": 209
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.03925594226708014,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.01284918141186004,
+              0.09261539432332919
+            ],
+            "videos_with_lower_error": 210
+          }
+        }
+      },
+      "Sports": {
+        "videos": 196,
+        "creators": 185,
+        "metrics": {
+          "title_metadata": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.2372219664187245,
+            "within_2x_fraction": 0.39285714285714285,
+            "smtpd_day30_popularity_mae": 1.7115118807440972,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 8502.602314201871,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 10,
+            "both_above_100k": 7
+          },
+          "resnet_32": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.2477850486843503,
+            "within_2x_fraction": 0.37755102040816324,
+            "smtpd_day30_popularity_mae": 1.7275292699528706,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 7173.05080871819,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 6,
+            "both_above_100k": 4
+          },
+          "resnet_64": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.240653624894754,
+            "within_2x_fraction": 0.35714285714285715,
+            "smtpd_day30_popularity_mae": 1.7175269229706098,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 6906.9635325810195,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 6,
+            "both_above_100k": 4
+          },
+          "resnet_224": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.2658342342387066,
+            "within_2x_fraction": 0.3877551020408163,
+            "smtpd_day30_popularity_mae": 1.754112520898617,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 8168.01730038341,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 8,
+            "both_above_100k": 5
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.010563082265625369,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08801113786002332,
+              0.06932277344629177
+            ],
+            "videos_with_lower_error": 100
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.003431658476029125,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08829059521143896,
+              0.07963234689146294
+            ],
+            "videos_with_lower_error": 98
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": -0.028612267819981677,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10221733188152794,
+              0.04789708267860044
+            ],
+            "videos_with_lower_error": 87
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.018049185554356306,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09095152953445208,
+              0.05310143839256693
+            ],
+            "videos_with_lower_error": 91
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.02518060934395255,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09694798299105616,
+              0.050227083179848926
+            ],
+            "videos_with_lower_error": 92
+          }
+        }
+      },
+      "Science  Technology": {
+        "videos": 100,
+        "creators": 97,
+        "metrics": {
+          "title_metadata": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.2793274984913219,
+            "within_2x_fraction": 0.38,
+            "smtpd_day30_popularity_mae": 1.6935621905848819,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4431.981351562004,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 4,
+            "both_above_100k": 4
+          },
+          "resnet_32": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.2514575993492798,
+            "within_2x_fraction": 0.41,
+            "smtpd_day30_popularity_mae": 1.6658835826039513,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 3774.982341654593,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 3,
+            "both_above_100k": 3
+          },
+          "resnet_64": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.2367175403555095,
+            "within_2x_fraction": 0.4,
+            "smtpd_day30_popularity_mae": 1.6467335544655264,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4574.579330516633,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 7,
+            "both_above_100k": 6
+          },
+          "resnet_224": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.2572064429495913,
+            "within_2x_fraction": 0.39,
+            "smtpd_day30_popularity_mae": 1.6849865681653768,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4486.131664660458,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 5,
+            "both_above_100k": 5
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.0278698991420422,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08635942353011165,
+              0.13881524596011466
+            ],
+            "videos_with_lower_error": 52
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.04260995813581239,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07412370675566092,
+              0.1644202583879166
+            ],
+            "videos_with_lower_error": 47
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.02212105554173069,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08282686674064245,
+              0.13021855744759644
+            ],
+            "videos_with_lower_error": 50
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.005748843600311511,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.12005372580029482,
+              0.11252051796354942
+            ],
+            "videos_with_lower_error": 47
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.020488902594081697,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.11456150744890055,
+              0.07447440671926568
+            ],
+            "videos_with_lower_error": 47
+          }
+        }
+      },
+      "Nonprofits  Activism": {
+        "videos": 137,
+        "creators": 125,
+        "metrics": {
+          "title_metadata": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.8938826450828279,
+            "within_2x_fraction": 0.5255474452554745,
+            "smtpd_day30_popularity_mae": 1.058826715058989,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 128.5726334587386,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.858498867756742,
+            "within_2x_fraction": 0.5182481751824818,
+            "smtpd_day30_popularity_mae": 1.0275591770875616,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 144.81753378088564,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 1,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.9189694120328633,
+            "within_2x_fraction": 0.46715328467153283,
+            "smtpd_day30_popularity_mae": 1.069672157982523,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 155.3630098491123,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 1,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.8723090993881295,
+            "within_2x_fraction": 0.49635036496350365,
+            "smtpd_day30_popularity_mae": 1.0352578764272489,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 145.92777215547994,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.03538377732608578,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05656792639025661,
+              0.1297737303699283
+            ],
+            "videos_with_lower_error": 74
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.02508676695003551,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1115435840584698,
+              0.06215918353217884
+            ],
+            "videos_with_lower_error": 68
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.02157354569469836,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.058621786956267706,
+              0.10601482970769234
+            ],
+            "videos_with_lower_error": 73
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.013810231631387417,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09623747428376525,
+              0.06947336222080659
+            ],
+            "videos_with_lower_error": 69
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.04666031264473387,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04100981546551566,
+              0.13423594379909726
+            ],
+            "videos_with_lower_error": 75
+          }
+        }
+      },
+      "Film  Animation": {
+        "videos": 120,
+        "creators": 105,
+        "metrics": {
+          "title_metadata": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.351288248846312,
+            "within_2x_fraction": 0.36666666666666664,
+            "smtpd_day30_popularity_mae": 1.7648083939860062,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 3112.5178922196283,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 5,
+            "both_above_100k": 2
+          },
+          "resnet_32": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.317958584486721,
+            "within_2x_fraction": 0.38333333333333336,
+            "smtpd_day30_popularity_mae": 1.71159307573374,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 2513.7524162377977,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.3626078145761684,
+            "within_2x_fraction": 0.3333333333333333,
+            "smtpd_day30_popularity_mae": 1.762186838176558,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 3388.9496422117118,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 4,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.2887834637114737,
+            "within_2x_fraction": 0.35,
+            "smtpd_day30_popularity_mae": 1.6838923594910356,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 2533.9361067729083,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 4,
+            "both_above_100k": 2
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.03332966435959103,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05795368658188802,
+              0.12363716153638414
+            ],
+            "videos_with_lower_error": 64
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.011319565729856521,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.11412825697507319,
+              0.09122541809001748
+            ],
+            "videos_with_lower_error": 58
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.06250478513483827,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02086518483849058,
+              0.14841215581760037
+            ],
+            "videos_with_lower_error": 68
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.029175120775247237,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06300368861934895,
+              0.1296547944102981
+            ],
+            "videos_with_lower_error": 61
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.07382435086469478,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.02211480730618852,
+              0.17038785693236547
+            ],
+            "videos_with_lower_error": 69
+          }
+        }
+      }
+    },
+    "683": {
+      "overall": {
+        "videos": 5000,
+        "creators": 4607,
+        "metrics": {
+          "title_metadata": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.278982314786583,
+            "within_2x_fraction": 0.3564,
+            "smtpd_day30_popularity_mae": 1.5428867211625827,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 694.3426054181349,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 71,
+            "both_above_100k": 45
+          },
+          "resnet_32": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.2646270859145106,
+            "within_2x_fraction": 0.3554,
+            "smtpd_day30_popularity_mae": 1.5182786278711167,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 663.235786387947,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 60,
+            "both_above_100k": 43
+          },
+          "resnet_64": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.247951960114914,
+            "within_2x_fraction": 0.3562,
+            "smtpd_day30_popularity_mae": 1.5009282284623842,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 647.518020974923,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 72,
+            "both_above_100k": 45
+          },
+          "resnet_224": {
+            "videos": 5000,
+            "mean_absolute_log_view_error": 1.249055743477199,
+            "within_2x_fraction": 0.3582,
+            "smtpd_day30_popularity_mae": 1.5031921761545337,
+            "median_actual_views": 706.0,
+            "median_predicted_views": 650.8497743835039,
+            "actual_above_100k": 243,
+            "predicted_above_100k": 70,
+            "both_above_100k": 43
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.014355228872072377,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.000619918661530526,
+              0.029617178321147186
+            ],
+            "videos_with_lower_error": 2549
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.031030354671668852,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.015183214069257371,
+              0.04656380948674806
+            ],
+            "videos_with_lower_error": 2596
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.0299265713093842,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.014210657829562582,
+              0.04628938914133801
+            ],
+            "videos_with_lower_error": 2582
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.015571342437311819,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0005018024016329954,
+              0.03172613282316468
+            ],
+            "videos_with_lower_error": 2546
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.001103783362284652,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.01686732717949592,
+              0.01444485516792815
+            ],
+            "videos_with_lower_error": 2477
+          }
+        }
+      },
+      "News & Politics": {
+        "videos": 281,
+        "creators": 212,
+        "metrics": {
+          "title_metadata": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.5128882743042453,
+            "within_2x_fraction": 0.28113879003558717,
+            "smtpd_day30_popularity_mae": 2.036131862611287,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 4629.190975115006,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.4743657544958275,
+            "within_2x_fraction": 0.26334519572953735,
+            "smtpd_day30_popularity_mae": 1.9825585261310572,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 5592.834457499292,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          },
+          "resnet_64": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.4261669163349586,
+            "within_2x_fraction": 0.2775800711743772,
+            "smtpd_day30_popularity_mae": 1.9170959602180666,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 5143.825870501682,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          },
+          "resnet_224": {
+            "videos": 281,
+            "mean_absolute_log_view_error": 1.437329023918633,
+            "within_2x_fraction": 0.28825622775800713,
+            "smtpd_day30_popularity_mae": 1.9292055358828648,
+            "median_actual_views": 4017.0,
+            "median_predicted_views": 4196.631092302232,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 1,
+            "both_above_100k": 0
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.038522519808418046,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.028950213734371264,
+              0.10683395284381596
+            ],
+            "videos_with_lower_error": 146
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.08672135796928683,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.017469666908541542,
+              0.15894650563010393
+            ],
+            "videos_with_lower_error": 152
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.07555925038561252,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.002089932309219198,
+              0.14684744422760335
+            ],
+            "videos_with_lower_error": 151
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.03703673057719447,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.031426218151384966,
+              0.10521951036668607
+            ],
+            "videos_with_lower_error": 150
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.011162107583674304,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07853237327311112,
+              0.053814209714810754
+            ],
+            "videos_with_lower_error": 140
+          }
+        }
+      },
+      "People  Blogs": {
+        "videos": 1762,
+        "creators": 1645,
+        "metrics": {
+          "title_metadata": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.3587378544762243,
+            "within_2x_fraction": 0.3427922814982974,
+            "smtpd_day30_popularity_mae": 1.4915544697298193,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 283.2538487862312,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 10,
+            "both_above_100k": 5
+          },
+          "resnet_32": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.347034545962806,
+            "within_2x_fraction": 0.3314415437003405,
+            "smtpd_day30_popularity_mae": 1.4738772048201743,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 262.2039917179178,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 9,
+            "both_above_100k": 6
+          },
+          "resnet_64": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.3239989518173756,
+            "within_2x_fraction": 0.322360953461975,
+            "smtpd_day30_popularity_mae": 1.4509153666081833,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 278.288365056831,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 15,
+            "both_above_100k": 7
+          },
+          "resnet_224": {
+            "videos": 1762,
+            "mean_absolute_log_view_error": 1.320571830873737,
+            "within_2x_fraction": 0.33938706015891035,
+            "smtpd_day30_popularity_mae": 1.4478516859132906,
+            "median_actual_views": 283.0,
+            "median_predicted_views": 273.74767138491336,
+            "actual_above_100k": 35,
+            "predicted_above_100k": 13,
+            "both_above_100k": 9
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.011703308513418515,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.014999299833208244,
+              0.038284644348930946
+            ],
+            "videos_with_lower_error": 908
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.034738902658848735,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.00887614175967359,
+              0.06043861861332032
+            ],
+            "videos_with_lower_error": 904
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.03816602360248726,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.00806384992436155,
+              0.06736582326716122
+            ],
+            "videos_with_lower_error": 937
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.02646271508906875,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.004457740818102965,
+              0.05608565843605952
+            ],
+            "videos_with_lower_error": 903
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.0034271209436385276,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.024753460951965494,
+              0.03109080520948378
+            ],
+            "videos_with_lower_error": 878
+          }
+        }
+      },
+      "Education": {
+        "videos": 453,
+        "creators": 403,
+        "metrics": {
+          "title_metadata": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.285165547824535,
+            "within_2x_fraction": 0.3355408388520971,
+            "smtpd_day30_popularity_mae": 1.654608528799525,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2744.705335954573,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          },
+          "resnet_32": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2082936391551622,
+            "within_2x_fraction": 0.3708609271523179,
+            "smtpd_day30_popularity_mae": 1.5584173446247123,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2687.8905821634644,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 3,
+            "both_above_100k": 2
+          },
+          "resnet_64": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.2043451482353824,
+            "within_2x_fraction": 0.37748344370860926,
+            "smtpd_day30_popularity_mae": 1.5510388585551809,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2252.0676142483594,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 453,
+            "mean_absolute_log_view_error": 1.233353602227447,
+            "within_2x_fraction": 0.3598233995584989,
+            "smtpd_day30_popularity_mae": 1.5882563470455051,
+            "median_actual_views": 2231.0,
+            "median_predicted_views": 2440.6500608506826,
+            "actual_above_100k": 23,
+            "predicted_above_100k": 2,
+            "both_above_100k": 0
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.0768719086693725,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.025934136988574764,
+              0.12806916210481975
+            ],
+            "videos_with_lower_error": 248
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.08082039958915245,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              0.024795497019011705,
+              0.13797396221098812
+            ],
+            "videos_with_lower_error": 251
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.05181194559708776,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              3.348394781531439e-05,
+              0.10270219573274258
+            ],
+            "videos_with_lower_error": 238
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.025059963072284745,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07819550410024213,
+              0.02692877768462839
+            ],
+            "videos_with_lower_error": 216
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.029008453992064677,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07940596417394899,
+              0.020671262166592208
+            ],
+            "videos_with_lower_error": 216
+          }
+        }
+      },
+      "Gaming": {
+        "videos": 772,
+        "creators": 740,
+        "metrics": {
+          "title_metadata": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.062159103326885,
+            "within_2x_fraction": 0.4170984455958549,
+            "smtpd_day30_popularity_mae": 1.1993972591138016,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 153.5712715575956,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 14,
+            "both_above_100k": 9
+          },
+          "resnet_32": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.0819704201300482,
+            "within_2x_fraction": 0.4067357512953368,
+            "smtpd_day30_popularity_mae": 1.211627696491138,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 151.8011820408534,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 11,
+            "both_above_100k": 7
+          },
+          "resnet_64": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.0693680562644325,
+            "within_2x_fraction": 0.42357512953367876,
+            "smtpd_day30_popularity_mae": 1.2001911630342592,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 140.33313165987758,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 12,
+            "both_above_100k": 9
+          },
+          "resnet_224": {
+            "videos": 772,
+            "mean_absolute_log_view_error": 1.0944846318029933,
+            "within_2x_fraction": 0.40025906735751293,
+            "smtpd_day30_popularity_mae": 1.2406327011925635,
+            "median_actual_views": 111.5,
+            "median_predicted_views": 166.34793404882524,
+            "actual_above_100k": 33,
+            "predicted_above_100k": 13,
+            "both_above_100k": 7
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.019811316803163358,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05297929772785534,
+              0.014629110276294575
+            ],
+            "videos_with_lower_error": 374
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.007208952937547838,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04025378158669737,
+              0.026922381784265606
+            ],
+            "videos_with_lower_error": 396
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": -0.03232552847610866,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06628687985881271,
+              0.002261156442369597
+            ],
+            "videos_with_lower_error": 363
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.012514211672945303,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.048703854861155686,
+              0.02330182372469623
+            ],
+            "videos_with_lower_error": 384
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.025116575538560823,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.060582949125829615,
+              0.009548303724021849
+            ],
+            "videos_with_lower_error": 368
+          }
+        }
+      },
+      "Howto  Style": {
+        "videos": 235,
+        "creators": 215,
+        "metrics": {
+          "title_metadata": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2304620355686808,
+            "within_2x_fraction": 0.3191489361702128,
+            "smtpd_day30_popularity_mae": 1.5732089448349276,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1169.3958828850962,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 2,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.2052479674162553,
+            "within_2x_fraction": 0.34893617021276596,
+            "smtpd_day30_popularity_mae": 1.5387632073751862,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1058.5919014890421,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          },
+          "resnet_64": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.212968487541948,
+            "within_2x_fraction": 0.35319148936170214,
+            "smtpd_day30_popularity_mae": 1.558965212939214,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1010.8659418328626,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 235,
+            "mean_absolute_log_view_error": 1.223990341116462,
+            "within_2x_fraction": 0.3191489361702128,
+            "smtpd_day30_popularity_mae": 1.5605278248057832,
+            "median_actual_views": 1393.0,
+            "median_predicted_views": 1074.4879936673412,
+            "actual_above_100k": 10,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.025214068152425526,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.049443725290050734,
+              0.09896106816755683
+            ],
+            "videos_with_lower_error": 121
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.017493548026733124,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06015315123473192,
+              0.09668480538584992
+            ],
+            "videos_with_lower_error": 120
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.006471694452218765,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06549132677462695,
+              0.08019479254649765
+            ],
+            "videos_with_lower_error": 120
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.018742373700206753,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08957469049836662,
+              0.05449342880581953
+            ],
+            "videos_with_lower_error": 108
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.011021853574514358,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0800552028229027,
+              0.05695823357283776
+            ],
+            "videos_with_lower_error": 115
+          }
+        }
+      },
+      "Music": {
+        "videos": 297,
+        "creators": 266,
+        "metrics": {
+          "title_metadata": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.3381032219301618,
+            "within_2x_fraction": 0.31986531986531985,
+            "smtpd_day30_popularity_mae": 1.7180416730292065,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 339.6892475050233,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 5,
+            "both_above_100k": 4
+          },
+          "resnet_32": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.3480288503710558,
+            "within_2x_fraction": 0.31986531986531985,
+            "smtpd_day30_popularity_mae": 1.7138706107547297,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 352.2852184171182,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.279401504235619,
+            "within_2x_fraction": 0.3569023569023569,
+            "smtpd_day30_popularity_mae": 1.6349480930722209,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 339.1989916421018,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 4,
+            "both_above_100k": 3
+          },
+          "resnet_224": {
+            "videos": 297,
+            "mean_absolute_log_view_error": 1.2884427381979986,
+            "within_2x_fraction": 0.3602693602693603,
+            "smtpd_day30_popularity_mae": 1.6419959212498716,
+            "median_actual_views": 440.0,
+            "median_predicted_views": 321.5510214118735,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.009925628440893865,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06916245319125196,
+              0.04936838701725386
+            ],
+            "videos_with_lower_error": 146
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.05870171769454272,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.002647252897830069,
+              0.1172973137315578
+            ],
+            "videos_with_lower_error": 165
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.049660483732163356,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.008298685199450127,
+              0.10884628922588449
+            ],
+            "videos_with_lower_error": 160
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.059586112173057225,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.003681632001271975,
+              0.1251077571170463
+            ],
+            "videos_with_lower_error": 162
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": -0.009041233962379372,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07281526013194073,
+              0.05716264620050923
+            ],
+            "videos_with_lower_error": 146
+          }
+        }
+      },
+      "Entertainment": {
+        "videos": 391,
+        "creators": 381,
+        "metrics": {
+          "title_metadata": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2720951191640244,
+            "within_2x_fraction": 0.35294117647058826,
+            "smtpd_day30_popularity_mae": 1.6804708236651682,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2779.366147883678,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 14,
+            "both_above_100k": 8
+          },
+          "resnet_32": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2468676261694733,
+            "within_2x_fraction": 0.35805626598465473,
+            "smtpd_day30_popularity_mae": 1.6443939070785445,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2546.4613480218222,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 11,
+            "both_above_100k": 9
+          },
+          "resnet_64": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.2790405270780603,
+            "within_2x_fraction": 0.3734015345268542,
+            "smtpd_day30_popularity_mae": 1.687848271688641,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 2455.0899482472923,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 11,
+            "both_above_100k": 6
+          },
+          "resnet_224": {
+            "videos": 391,
+            "mean_absolute_log_view_error": 1.256700727240971,
+            "within_2x_fraction": 0.34782608695652173,
+            "smtpd_day30_popularity_mae": 1.6580691176577225,
+            "median_actual_views": 2738.0,
+            "median_predicted_views": 3008.8498176693242,
+            "actual_above_100k": 31,
+            "predicted_above_100k": 13,
+            "both_above_100k": 8
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.02522749299455133,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.025537912388733874,
+              0.07606601728432688
+            ],
+            "videos_with_lower_error": 197
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.006945407914035701,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05996836457096579,
+              0.04468115624633481
+            ],
+            "videos_with_lower_error": 198
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.015394391923053455,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.038563280523709054,
+              0.06840830772086699
+            ],
+            "videos_with_lower_error": 197
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": -0.009833101071497876,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.06365904979153593,
+              0.044366762154552854
+            ],
+            "videos_with_lower_error": 193
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.022339799837089162,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03375112219477872,
+              0.0795908693019236
+            ],
+            "videos_with_lower_error": 191
+          }
+        }
+      },
+      "Sports": {
+        "videos": 196,
+        "creators": 185,
+        "metrics": {
+          "title_metadata": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.316193536285432,
+            "within_2x_fraction": 0.3163265306122449,
+            "smtpd_day30_popularity_mae": 1.821252143022515,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 7910.222221338847,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 3,
+            "both_above_100k": 2
+          },
+          "resnet_32": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.3043336195734194,
+            "within_2x_fraction": 0.35714285714285715,
+            "smtpd_day30_popularity_mae": 1.8079264420673082,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 8078.807143267286,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 4,
+            "both_above_100k": 3
+          },
+          "resnet_64": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.273104581381214,
+            "within_2x_fraction": 0.30612244897959184,
+            "smtpd_day30_popularity_mae": 1.7629045549742328,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 7621.944706039382,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 8,
+            "both_above_100k": 5
+          },
+          "resnet_224": {
+            "videos": 196,
+            "mean_absolute_log_view_error": 1.252500088810366,
+            "within_2x_fraction": 0.35714285714285715,
+            "smtpd_day30_popularity_mae": 1.7368154493463666,
+            "median_actual_views": 7152.0,
+            "median_predicted_views": 7611.902642112704,
+            "actual_above_100k": 20,
+            "predicted_above_100k": 6,
+            "both_above_100k": 5
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.011859916712012405,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.05537444189714883,
+              0.07860060175042462
+            ],
+            "videos_with_lower_error": 94
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.043088954904217734,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.036893515598287865,
+              0.12496956160706847
+            ],
+            "videos_with_lower_error": 102
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.06369344747506592,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.020176240981976377,
+              0.15026215829699258
+            ],
+            "videos_with_lower_error": 98
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.05183353076305351,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.019304896024637145,
+              0.1218954005496401
+            ],
+            "videos_with_lower_error": 112
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.020604492570848173,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0497353839028355,
+              0.09067163614907105
+            ],
+            "videos_with_lower_error": 101
+          }
+        }
+      },
+      "Science  Technology": {
+        "videos": 100,
+        "creators": 97,
+        "metrics": {
+          "title_metadata": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.270457970450896,
+            "within_2x_fraction": 0.41,
+            "smtpd_day30_popularity_mae": 1.6842633913154543,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 5078.84946247148,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 4,
+            "both_above_100k": 4
+          },
+          "resnet_32": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.2541868377990315,
+            "within_2x_fraction": 0.37,
+            "smtpd_day30_popularity_mae": 1.6532040488048445,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4591.933402116334,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 3,
+            "both_above_100k": 3
+          },
+          "resnet_64": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.3089311555387892,
+            "within_2x_fraction": 0.33,
+            "smtpd_day30_popularity_mae": 1.7397228169717933,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4464.688360400577,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 4,
+            "both_above_100k": 4
+          },
+          "resnet_224": {
+            "videos": 100,
+            "mean_absolute_log_view_error": 1.250112495560739,
+            "within_2x_fraction": 0.4,
+            "smtpd_day30_popularity_mae": 1.6636980023654777,
+            "median_actual_views": 4467.0,
+            "median_predicted_views": 4189.552263680414,
+            "actual_above_100k": 15,
+            "predicted_above_100k": 5,
+            "both_above_100k": 4
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.016271132651864795,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08515896944058063,
+              0.11637452340439461
+            ],
+            "videos_with_lower_error": 51
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.03847318508789305,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.14330701166605495,
+              0.06650943503335131
+            ],
+            "videos_with_lower_error": 48
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.02034547489015716,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.08209225371358625,
+              0.12535285226293233
+            ],
+            "videos_with_lower_error": 50
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.004074342238292363,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.09389966532743806,
+              0.10214429507094433
+            ],
+            "videos_with_lower_error": 49
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.058818659978050206,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.048312319849228354,
+              0.16557138814186137
+            ],
+            "videos_with_lower_error": 59
+          }
+        }
+      },
+      "Nonprofits  Activism": {
+        "videos": 137,
+        "creators": 125,
+        "metrics": {
+          "title_metadata": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.858387028966305,
+            "within_2x_fraction": 0.5620437956204379,
+            "smtpd_day30_popularity_mae": 1.0180993715323914,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 180.22761112755998,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          },
+          "resnet_32": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.9111021431451496,
+            "within_2x_fraction": 0.48175182481751827,
+            "smtpd_day30_popularity_mae": 1.0575300382002444,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 147.46567892362856,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 1,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.8990234066285719,
+            "within_2x_fraction": 0.49635036496350365,
+            "smtpd_day30_popularity_mae": 1.0420554500800951,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 141.4927980070194,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          },
+          "resnet_224": {
+            "videos": 137,
+            "mean_absolute_log_view_error": 0.8605055017055793,
+            "within_2x_fraction": 0.45255474452554745,
+            "smtpd_day30_popularity_mae": 1.0002951663693487,
+            "median_actual_views": 159.0,
+            "median_predicted_views": 138.65520444149445,
+            "actual_above_100k": 2,
+            "predicted_above_100k": 0,
+            "both_above_100k": 0
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": -0.052715114178844585,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.14795266734047924,
+              0.04156296816475997
+            ],
+            "videos_with_lower_error": 60
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": -0.04063637766226687,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.1403617577638241,
+              0.05999807292483919
+            ],
+            "videos_with_lower_error": 62
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": -0.0021184727392740245,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.0905673707044276,
+              0.09090031441175542
+            ],
+            "videos_with_lower_error": 67
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.050596641439570565,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04770420780130126,
+              0.15004018598142435
+            ],
+            "videos_with_lower_error": 78
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.038517904922992854,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.03889500632192636,
+              0.11978414810272246
+            ],
+            "videos_with_lower_error": 70
+          }
+        }
+      },
+      "Film  Animation": {
+        "videos": 120,
+        "creators": 105,
+        "metrics": {
+          "title_metadata": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.353622005340895,
+            "within_2x_fraction": 0.36666666666666664,
+            "smtpd_day30_popularity_mae": 1.7740766499570682,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 2993.403398220011,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 3,
+            "both_above_100k": 1
+          },
+          "resnet_32": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.320046107656492,
+            "within_2x_fraction": 0.39166666666666666,
+            "smtpd_day30_popularity_mae": 1.7022234714592561,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 3110.28571516755,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          },
+          "resnet_64": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.347080514343403,
+            "within_2x_fraction": 0.3416666666666667,
+            "smtpd_day30_popularity_mae": 1.7563879362193828,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 2615.7632266823503,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 1,
+            "both_above_100k": 1
+          },
+          "resnet_224": {
+            "videos": 120,
+            "mean_absolute_log_view_error": 1.2965835562298091,
+            "within_2x_fraction": 0.38333333333333336,
+            "smtpd_day30_popularity_mae": 1.6766673597858035,
+            "median_actual_views": 2397.0,
+            "median_predicted_views": 2873.0223389205585,
+            "actual_above_100k": 9,
+            "predicted_above_100k": 2,
+            "both_above_100k": 1
+          }
+        },
+        "paired_gains": {
+          "resnet_32_over_title_metadata": {
+            "mean_log_error_reduction": 0.03357589768440293,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.058561029029501666,
+              0.12335273647960401
+            ],
+            "videos_with_lower_error": 68
+          },
+          "resnet_64_over_title_metadata": {
+            "mean_log_error_reduction": 0.006541490997492129,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.10916738862666678,
+              0.12013865633582005
+            ],
+            "videos_with_lower_error": 57
+          },
+          "resnet_224_over_title_metadata": {
+            "mean_log_error_reduction": 0.057038449111085895,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04442215325782284,
+              0.16178739023678004
+            ],
+            "videos_with_lower_error": 61
+          },
+          "resnet_224_over_resnet_32": {
+            "mean_log_error_reduction": 0.023462551426682972,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.07660602008621797,
+              0.12855966334833674
+            ],
+            "videos_with_lower_error": 62
+          },
+          "resnet_224_over_resnet_64": {
+            "mean_log_error_reduction": 0.05049695811359377,
+            "fixed_predictions_uploader_bootstrap_95_percent": [
+              -0.04380620983459921,
+              0.1454695228144138
+            ],
+            "videos_with_lower_error": 67
+          }
+        }
+      }
+    }
+  }
+}

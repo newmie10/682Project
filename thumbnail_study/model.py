@@ -74,13 +74,24 @@ def make_regressor(n_inputs, initial_median):
     return model
 
 
-def train_head(train_x, val_x, train_targets, val_targets, device, seed=SEED):
+def train_head(
+    train_x,
+    val_x,
+    train_targets,
+    val_targets,
+    device,
+    seed=SEED,
+    *,
+    batch_size=BATCH_SIZE,
+    max_epochs=MAX_EPOCHS,
+):
     torch.manual_seed(seed)
     shuffle = torch.Generator().manual_seed(seed)
     train_x = torch.as_tensor(train_x, dtype=torch.float32, device=device)
-    val_x = torch.as_tensor(val_x, dtype=torch.float32, device=device)
     train_y = torch.as_tensor(train_targets, dtype=torch.float32, device=device)
-    val_y = torch.as_tensor(val_targets, dtype=torch.float32, device=device)
+    if val_x is not None:
+        val_x = torch.as_tensor(val_x, dtype=torch.float32, device=device)
+        val_y = torch.as_tensor(val_targets, dtype=torch.float32, device=device)
     model = make_regressor(train_x.shape[1], float(np.median(train_targets))).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=LEARNING_RATE, weight_decay=WEIGHT_DECAY
@@ -89,13 +100,15 @@ def train_head(train_x, val_x, train_targets, val_targets, device, seed=SEED):
     best_error = float("inf")
     best_epoch = 0
     history = []
-    for epoch in range(1, MAX_EPOCHS + 1):
+    for epoch in range(1, max_epochs + 1):
         model.train()
-        for batch in torch.randperm(len(train_y), generator=shuffle).split(BATCH_SIZE):
+        for batch in torch.randperm(len(train_y), generator=shuffle).split(batch_size):
             batch = batch.to(device)
             optimizer.zero_grad()
             loss(model(train_x[batch]).squeeze(-1), train_y[batch]).backward()
             optimizer.step()
+        if val_x is None:
+            continue
         model.eval()
         with torch.inference_mode():
             error = float(loss(model(val_x).squeeze(-1).clamp_min(0), val_y))
@@ -108,11 +121,13 @@ def train_head(train_x, val_x, train_targets, val_targets, device, seed=SEED):
         if epoch - best_epoch >= PATIENCE:
             break
 
-    model.load_state_dict(best_state)
-    with torch.inference_mode():
-        forecasts = np.expm1(
-            model(val_x).squeeze(-1).clamp_min(0).cpu().numpy().astype(np.float64)
-        )
+    if val_x is None:
+        best_epoch = max_epochs
+        best_state = model.state_dict()
+        forecasts = None
+    else:
+        model.load_state_dict(best_state)
+        forecasts = np.expm1(predict_log(model, val_x, device))
     saved = {
         "input_dim": train_x.shape[1],
         "best_epoch": best_epoch,
