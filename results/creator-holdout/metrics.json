@@ -1,0 +1,225 @@
+{
+  "split": {
+    "train": 123308,
+    "validation": 5405,
+    "test": 11556
+  },
+  "30": {
+    "682": {
+      "models": {
+        "title": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 1.3749936458774998,
+          "within_2x_fraction": 0.333073727933541,
+          "smtpd_day30_popularity_mae": 1.681272118325548,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1117.6803936576475,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 219,
+          "both_above_100k": 138
+        },
+        "title_image": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 1.3328714243553406,
+          "within_2x_fraction": 0.3426791277258567,
+          "smtpd_day30_popularity_mae": 1.6210495327175911,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1174.8678595055753,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 311,
+          "both_above_100k": 187
+        },
+        "title_creator": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 0.972788865947642,
+          "within_2x_fraction": 0.4910868812737972,
+          "smtpd_day30_popularity_mae": 1.169616169287284,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1073.6980295440926,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 429,
+          "both_above_100k": 313
+        },
+        "title_creator_image": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 0.9713615450808564,
+          "within_2x_fraction": 0.47923156801661476,
+          "smtpd_day30_popularity_mae": 1.1667101023293636,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1092.5150490827086,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 420,
+          "both_above_100k": 305
+        }
+      },
+      "image_gain_unseen_creators": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.04212222152215952,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          0.021499328567874045,
+          0.06348112640101834
+        ],
+        "videos_with_lower_error": 6008,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.5164753559290389,
+          "challenger_accuracy": 0.5265416075142806,
+          "change_95_percent": [
+            -0.01453362060962218,
+            0.03448648248794708
+          ]
+        }
+      },
+      "image_gain_given_history": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.0014273208667855738,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          -0.00649843575608057,
+          0.009452837527024452
+        ],
+        "videos_with_lower_error": 5763,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.21628982869880864,
+          "challenger_accuracy": 0.27028302011644045,
+          "change_95_percent": [
+            0.036601616090205215,
+            0.07155399916067849
+          ]
+        }
+      },
+      "history_gain": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.40220477992985804,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          0.33113903996995464,
+          0.4937337454106439
+        ],
+        "videos_with_lower_error": 7403,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.5164753559290389,
+          "challenger_accuracy": 0.21628982869880864,
+          "change_95_percent": [
+            -0.3218501822564461,
+            -0.27779019891939954
+          ]
+        }
+      }
+    },
+    "683": {
+      "models": {
+        "title": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 1.3769064041100252,
+          "within_2x_fraction": 0.33506403599861545,
+          "smtpd_day30_popularity_mae": 1.6836417288852532,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1089.0475751664303,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 271,
+          "both_above_100k": 144
+        },
+        "title_image": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 1.320105600786673,
+          "within_2x_fraction": 0.33714087919695396,
+          "smtpd_day30_popularity_mae": 1.600891042611315,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1131.2042288303937,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 265,
+          "both_above_100k": 169
+        },
+        "title_creator": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 0.9784470114393486,
+          "within_2x_fraction": 0.4886638975424022,
+          "smtpd_day30_popularity_mae": 1.1741886388191318,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1157.665739393462,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 456,
+          "both_above_100k": 330
+        },
+        "title_creator_image": {
+          "videos": 11556,
+          "mean_absolute_log_view_error": 0.9705682612824694,
+          "within_2x_fraction": 0.4832987192800277,
+          "smtpd_day30_popularity_mae": 1.1656506212233828,
+          "median_actual_views": 1107.5,
+          "median_predicted_views": 1062.7396607257815,
+          "actual_above_100k": 763,
+          "predicted_above_100k": 403,
+          "both_above_100k": 290
+        }
+      },
+      "image_gain_unseen_creators": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.056800803323352016,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          0.034386317451806696,
+          0.08063391114200164
+        ],
+        "videos_with_lower_error": 6154,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.5259759507351695,
+          "challenger_accuracy": 0.522058512724591,
+          "change_95_percent": [
+            -0.027335314814197216,
+            0.01999289699974558
+          ]
+        }
+      },
+      "image_gain_given_history": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.007878750156879343,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          -0.000742842529462932,
+          0.01660748323067728
+        ],
+        "videos_with_lower_error": 5814,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.22307980064398658,
+          "challenger_accuracy": 0.2635974073498947,
+          "change_95_percent": [
+            0.022800419772436728,
+            0.058143194767278854
+          ]
+        }
+      },
+      "history_gain": {
+        "videos": 11556,
+        "creators": 6359,
+        "mean_log_error_reduction": 0.3984593926706764,
+        "fixed_predictions_uploader_bootstrap_95_percent": [
+          0.3266922644000213,
+          0.49363907687517755
+        ],
+        "videos_with_lower_error": 7373,
+        "ranking": {
+          "creators": 1507,
+          "pairs": 51269,
+          "reference_accuracy": 0.5259759507351695,
+          "challenger_accuracy": 0.22307980064398658,
+          "change_95_percent": [
+            -0.32504388189830025,
+            -0.2803696238725519
+          ]
+        }
+      }
+    }
+  }
+}
