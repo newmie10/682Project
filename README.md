@@ -11,7 +11,7 @@ At day 30, adding thumbnails lowered mean absolute `log1p` view error by **3.3% 
 
 ## Reproduce the benchmark
 
-Get `basic_view_pn.csv` and `img_yt.zip` from SMTPD. Keep the archive zipped and put both files in `~/Downloads`. The run requires Python 3.14 with the listed dependencies. Use a CUDA machine for the full run. [SMTPD release](https://github.com/zhuwei321/SMTPD) · [Dataset files](https://drive.google.com/drive/folders/1PmUrmfCAyH-jzUP-BSk0KeEpx19nOaBM?usp=sharing)
+Get `basic_view_pn.csv` and `img_yt.zip` from SMTPD. Keep the archive zipped and put both files in `~/Downloads` or the project folder. The run requires Python 3.14 with the listed dependencies. Use a CUDA machine for the full run. [SMTPD release](https://github.com/zhuwei321/SMTPD) · [Dataset files](https://drive.google.com/drive/folders/1PmUrmfCAyH-jzUP-BSk0KeEpx19nOaBM?usp=sharing)
 
 ```sh
 python -m pip install -r requirements.txt
