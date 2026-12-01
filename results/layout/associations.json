@@ -1,0 +1,1036 @@
+{
+  "note": "creator fixed effects; per-SD coefficients in log views; associations only",
+  "joint": {
+    "face_present": {
+      "coef_log_views_per_sd": -0.031176541709780892,
+      "percent_views_per_sd": -3.06955646923141,
+      "creator_bootstrap_95_percent": [
+        -0.07006481192163243,
+        0.007587765258345301
+      ],
+      "p": 0.11973359714174663,
+      "p_holm": 0.8381351799922264
+    },
+    "face_area": {
+      "coef_log_views_per_sd": 0.0028867698569596746,
+      "percent_views_per_sd": 0.28909405894124635,
+      "creator_bootstrap_95_percent": [
+        -0.02519971039381113,
+        0.030250414090301537
+      ],
+      "p": 0.8361791923196275,
+      "p_holm": 1.0
+    },
+    "face_count": {
+      "coef_log_views_per_sd": 0.06378549408171655,
+      "percent_views_per_sd": 6.586374015772256,
+      "creator_bootstrap_95_percent": [
+        0.02363557591663205,
+        0.10355826358076083
+      ],
+      "p": 0.0016800063051452341,
+      "p_holm": 0.02016007566174281
+    },
+    "text_present": {
+      "coef_log_views_per_sd": -0.021079258472371933,
+      "percent_views_per_sd": -2.08586437541906,
+      "creator_bootstrap_95_percent": [
+        -0.06638315226076576,
+        0.023254336417237367
+      ],
+      "p": 0.3514827640614462,
+      "p_holm": 1.0
+    },
+    "text_area": {
+      "coef_log_views_per_sd": 0.07249707461503974,
+      "percent_views_per_sd": 7.518966074189135,
+      "creator_bootstrap_95_percent": [
+        0.00017863980640769612,
+        0.15041479207899477
+      ],
+      "p": 0.05613324616287034,
+      "p_holm": 0.505199215465833
+    },
+    "text_boxes": {
+      "coef_log_views_per_sd": 0.007988278043980496,
+      "percent_views_per_sd": 0.8020269465754579,
+      "creator_bootstrap_95_percent": [
+        -0.04446467758228161,
+        0.06043076013847638
+      ],
+      "p": 0.7712661112840611,
+      "p_holm": 1.0
+    },
+    "brightness": {
+      "coef_log_views_per_sd": -0.04617262923365875,
+      "percent_views_per_sd": -4.5122891741616895,
+      "creator_bootstrap_95_percent": [
+        -0.08768987777359924,
+        -0.005148803215478327
+      ],
+      "p": 0.028878286164065847,
+      "p_holm": 0.3176611478047243
+    },
+    "saturation": {
+      "coef_log_views_per_sd": -0.018599782697612123,
+      "percent_views_per_sd": -1.84278742095373,
+      "creator_bootstrap_95_percent": [
+        -0.06662296049266989,
+        0.025141058218742355
+      ],
+      "p": 0.42908466922508426,
+      "p_holm": 1.0
+    },
+    "colorfulness": {
+      "coef_log_views_per_sd": 0.03794809676435964,
+      "percent_views_per_sd": 3.8677320765669285,
+      "creator_bootstrap_95_percent": [
+        -0.012369890611153506,
+        0.08822395447899213
+      ],
+      "p": 0.14554605886246774,
+      "p_holm": 0.8732763531748065
+    },
+    "contrast": {
+      "coef_log_views_per_sd": -0.027974970582958836,
+      "percent_views_per_sd": -2.7587294580205017,
+      "creator_bootstrap_95_percent": [
+        -0.06038505897430212,
+        0.004332356899991327
+      ],
+      "p": 0.098087446001567,
+      "p_holm": 0.784699568012536
+    },
+    "edge_density": {
+      "coef_log_views_per_sd": 0.016344697002986252,
+      "percent_views_per_sd": 1.6479002291724343,
+      "creator_bootstrap_95_percent": [
+        -0.011521461330991769,
+        0.044711067782068646
+      ],
+      "p": 0.2568758039789989,
+      "p_holm": 1.0
+    },
+    "color_count": {
+      "coef_log_views_per_sd": 0.03149384266161162,
+      "percent_views_per_sd": 3.199502123352212,
+      "creator_bootstrap_95_percent": [
+        0.0009543969067030589,
+        0.06231125850964741
+      ],
+      "p": 0.048887459229603976,
+      "p_holm": 0.48887459229603974
+    },
+    "log_duration": {
+      "coef_log_views_per_sd": 0.3600382057679062,
+      "percent_views_per_sd": 43.3384177057401,
+      "creator_bootstrap_95_percent": [
+        0.28002765294562976,
+        0.44521974528686376
+      ],
+      "p": 4.7815707242542513e-17
+    }
+  },
+  "sample": {
+    "videos": 17985,
+    "creators": 1778
+  },
+  "marginal": {
+    "face_present": {
+      "coef_log_views_per_sd": 0.005268695193179999,
+      "percent_views_per_sd": 0.5282599175589463,
+      "creator_bootstrap_95_percent": [
+        -0.024665563580573858,
+        0.035983365433970654
+      ],
+      "p": 0.7341431698258247
+    },
+    "face_area": {
+      "coef_log_views_per_sd": -0.001224743517180217,
+      "percent_views_per_sd": -0.1223993824930255,
+      "creator_bootstrap_95_percent": [
+        -0.025798611769234286,
+        0.023768871635780637
+      ],
+      "p": 0.9232599411496945
+    },
+    "face_count": {
+      "coef_log_views_per_sd": 0.04987578586278414,
+      "percent_views_per_sd": 5.114052175358264,
+      "creator_bootstrap_95_percent": [
+        0.014945409949384366,
+        0.08482383749730017
+      ],
+      "p": 0.004795426366790939
+    },
+    "text_present": {
+      "coef_log_views_per_sd": -0.007489383893359193,
+      "percent_views_per_sd": -0.7461408341257609,
+      "creator_bootstrap_95_percent": [
+        -0.04367364540106292,
+        0.029084646246736807
+      ],
+      "p": 0.6856122577413564
+    },
+    "text_area": {
+      "coef_log_views_per_sd": 0.05833189995084946,
+      "percent_views_per_sd": 6.00667734395545,
+      "creator_bootstrap_95_percent": [
+        -0.0017506693906232849,
+        0.1189447369897977
+      ],
+      "p": 0.0603071204261705
+    },
+    "text_boxes": {
+      "coef_log_views_per_sd": 0.009416743630904289,
+      "percent_views_per_sd": 0.9461220661182203,
+      "creator_bootstrap_95_percent": [
+        -0.027603950510598146,
+        0.050354532685510954
+      ],
+      "p": 0.6357510347501159
+    },
+    "brightness": {
+      "coef_log_views_per_sd": -0.02774181709135417,
+      "percent_views_per_sd": -2.7360546730156354,
+      "creator_bootstrap_95_percent": [
+        -0.06645638237981309,
+        0.006754314088586162
+      ],
+      "p": 0.14097013491935845
+    },
+    "saturation": {
+      "coef_log_views_per_sd": 0.0134086160836478,
+      "percent_views_per_sd": 1.3498914718156558,
+      "creator_bootstrap_95_percent": [
+        -0.023477126441341388,
+        0.045340341845447316
+      ],
+      "p": 0.46227195835436274
+    },
+    "colorfulness": {
+      "coef_log_views_per_sd": 0.015418938573488495,
+      "percent_views_per_sd": 1.553842372838735,
+      "creator_bootstrap_95_percent": [
+        -0.02141974145003822,
+        0.050609796353629576
+      ],
+      "p": 0.40705076174002364
+    },
+    "contrast": {
+      "coef_log_views_per_sd": -0.017364008019561582,
+      "percent_views_per_sd": -1.7214122424408431,
+      "creator_bootstrap_95_percent": [
+        -0.049523102637392465,
+        0.01527108738873878
+      ],
+      "p": 0.29737400476061704
+    },
+    "edge_density": {
+      "coef_log_views_per_sd": 0.03534752695046828,
+      "percent_views_per_sd": 3.597967710458795,
+      "creator_bootstrap_95_percent": [
+        0.004920037468484933,
+        0.06550688882419603
+      ],
+      "p": 0.021287558214984247
+    },
+    "color_count": {
+      "coef_log_views_per_sd": 0.03203011336646801,
+      "percent_views_per_sd": 3.25485983512961,
+      "creator_bootstrap_95_percent": [
+        0.001980923553692125,
+        0.06309939074526257
+      ],
+      "p": 0.04574053019267091
+    }
+  },
+  "positions": {
+    "face_present": {
+      "sample": {
+        "videos": 11406,
+        "creators": 1289
+      },
+      "face_x": {
+        "coef_log_views_per_sd": -0.000846258229759013,
+        "percent_views_per_sd": -0.08459002542503233,
+        "creator_bootstrap_95_percent": [
+          -0.028466862936400803,
+          0.028627783417402138
+        ],
+        "p": 0.9531800729269411
+      },
+      "face_y": {
+        "coef_log_views_per_sd": -0.03987720447219593,
+        "percent_views_per_sd": -3.909257295734313,
+        "creator_bootstrap_95_percent": [
+          -0.08192003941227567,
+          0.0037667583334560157
+        ],
+        "p": 0.06892026611897101
+      },
+      "face_offcenter": {
+        "coef_log_views_per_sd": 0.009865620021809282,
+        "percent_views_per_sd": 0.9914445684067387,
+        "creator_bootstrap_95_percent": [
+          -0.023932770056498562,
+          0.042830630673617455
+        ],
+        "p": 0.5604384385494681
+      }
+    },
+    "text_present": {
+      "sample": {
+        "videos": 15448,
+        "creators": 1609
+      },
+      "text_x": {
+        "coef_log_views_per_sd": -0.023029077606976783,
+        "percent_views_per_sd": -2.2765932268002,
+        "creator_bootstrap_95_percent": [
+          -0.04921934067640645,
+          0.004841079790332338
+        ],
+        "p": 0.09306365928241729
+      },
+      "text_y": {
+        "coef_log_views_per_sd": 0.005209374793862559,
+        "percent_views_per_sd": 0.5222967179093901,
+        "creator_bootstrap_95_percent": [
+          -0.028575204465392648,
+          0.04184315550319873
+        ],
+        "p": 0.777870831262111
+      },
+      "text_offcenter": {
+        "coef_log_views_per_sd": 0.013381477252693496,
+        "percent_views_per_sd": 1.347140991566343,
+        "creator_bootstrap_95_percent": [
+          -0.0337323555810177,
+          0.059923518916869395
+        ],
+        "p": 0.5737720813863777
+      }
+    }
+  },
+  "between_creator": {
+    "face_present": {
+      "coef_log_views_per_sd": -0.03903352709139157,
+      "creator_bootstrap_95_percent": [
+        -0.2006078070304367,
+        0.11786880694129881
+      ]
+    },
+    "face_area": {
+      "coef_log_views_per_sd": 0.23763553894667622,
+      "creator_bootstrap_95_percent": [
+        0.13487195357221338,
+        0.34353472140099206
+      ]
+    },
+    "face_count": {
+      "coef_log_views_per_sd": 0.056425041601719995,
+      "creator_bootstrap_95_percent": [
+        -0.08173072779422579,
+        0.20259283329182226
+      ]
+    },
+    "text_present": {
+      "coef_log_views_per_sd": 0.1971062748443392,
+      "creator_bootstrap_95_percent": [
+        0.04711494186294447,
+        0.3418965141208708
+      ]
+    },
+    "text_area": {
+      "coef_log_views_per_sd": -0.30585831142804004,
+      "creator_bootstrap_95_percent": [
+        -0.4515266253683165,
+        -0.16063870965003268
+      ]
+    },
+    "text_boxes": {
+      "coef_log_views_per_sd": -0.2979868007760718,
+      "creator_bootstrap_95_percent": [
+        -0.4605056668619584,
+        -0.14269268315765513
+      ]
+    },
+    "brightness": {
+      "coef_log_views_per_sd": -0.10700830973381487,
+      "creator_bootstrap_95_percent": [
+        -0.21616138293727405,
+        0.004842342690037352
+      ]
+    },
+    "saturation": {
+      "coef_log_views_per_sd": -0.06352115196749888,
+      "creator_bootstrap_95_percent": [
+        -0.2093541431588078,
+        0.07675208724587826
+      ]
+    },
+    "colorfulness": {
+      "coef_log_views_per_sd": 0.011077843886750337,
+      "creator_bootstrap_95_percent": [
+        -0.1773121851131209,
+        0.20325761076152238
+      ]
+    },
+    "contrast": {
+      "coef_log_views_per_sd": -0.0009619370118382599,
+      "creator_bootstrap_95_percent": [
+        -0.11600690595659517,
+        0.12109730055002835
+      ]
+    },
+    "edge_density": {
+      "coef_log_views_per_sd": 0.5333535206620694,
+      "creator_bootstrap_95_percent": [
+        0.4139295146133232,
+        0.656650617687748
+      ]
+    },
+    "color_count": {
+      "coef_log_views_per_sd": -0.0014839861283302306,
+      "creator_bootstrap_95_percent": [
+        -0.11216124663127355,
+        0.11008574062649738
+      ]
+    },
+    "log_duration": {
+      "coef_log_views_per_sd": 0.1450506989098231,
+      "creator_bootstrap_95_percent": [
+        0.06191468251663821,
+        0.2291523856098399
+      ]
+    }
+  },
+  "by_category": {
+    "categories": {
+      "Education": {
+        "creators": 283,
+        "face_present": {
+          "coef_log_views_per_sd": -0.07467018849827582,
+          "creator_bootstrap_95_percent": [
+            -0.17056976824555925,
+            0.04198088721925012
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": 0.03346604889027493,
+          "creator_bootstrap_95_percent": [
+            -0.03761935735501164,
+            0.11283778499439857
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": -0.019316469013648044,
+          "creator_bootstrap_95_percent": [
+            -0.12371112623592423,
+            0.08510821257180114
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": 0.030788645557051915,
+          "creator_bootstrap_95_percent": [
+            -0.10901873015538276,
+            0.17635178483589967
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.018948206961947163,
+          "creator_bootstrap_95_percent": [
+            -0.09615777444899927,
+            0.13339570517862875
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": -0.044486850120918936,
+          "creator_bootstrap_95_percent": [
+            -0.13685206024268082,
+            0.05016885236292561
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": -0.04700747156478329,
+          "creator_bootstrap_95_percent": [
+            -0.13655359575455195,
+            0.04157568511283651
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": -0.09343517916183945,
+          "creator_bootstrap_95_percent": [
+            -0.1881556385514023,
+            0.0061614169296237056
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": 0.10687220497935342,
+          "creator_bootstrap_95_percent": [
+            -0.01039463892701095,
+            0.21686653173657736
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.057376819675334235,
+          "creator_bootstrap_95_percent": [
+            -0.13601392724403236,
+            0.012086571902672903
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": 0.07078341655778415,
+          "creator_bootstrap_95_percent": [
+            -0.02362840148175547,
+            0.16390547881759396
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.01727087403114272,
+          "creator_bootstrap_95_percent": [
+            -0.050749371966114155,
+            0.08735762447151782
+          ]
+        }
+      },
+      "Howto  Style": {
+        "creators": 112,
+        "face_present": {
+          "coef_log_views_per_sd": 0.009148507795038221,
+          "creator_bootstrap_95_percent": [
+            -0.0864352549072433,
+            0.12061929859245753
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": -0.07724256324665714,
+          "creator_bootstrap_95_percent": [
+            -0.17540956958975706,
+            0.010244871823430693
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.16354555000914192,
+          "creator_bootstrap_95_percent": [
+            0.08211899339042421,
+            0.24792931382819475
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": 0.018386992192061014,
+          "creator_bootstrap_95_percent": [
+            -0.055768948738049814,
+            0.09063077743623146
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.09696941723488807,
+          "creator_bootstrap_95_percent": [
+            -0.13421238932045976,
+            0.36748415615530944
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": -0.04559966246434464,
+          "creator_bootstrap_95_percent": [
+            -0.1530145760724634,
+            0.03820662420745337
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": 0.0033744586890762035,
+          "creator_bootstrap_95_percent": [
+            -0.0957088865531337,
+            0.10408777834707969
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": -0.06020162309527885,
+          "creator_bootstrap_95_percent": [
+            -0.19820776079026295,
+            0.07415050543732347
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": -0.06527743804256106,
+          "creator_bootstrap_95_percent": [
+            -0.20578576417026878,
+            0.07824596575256251
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.0098405925002606,
+          "creator_bootstrap_95_percent": [
+            -0.08760299699069386,
+            0.07849568584578816
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": -0.018202844756052237,
+          "creator_bootstrap_95_percent": [
+            -0.0879439255194621,
+            0.0505742938729446
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.008526243296121033,
+          "creator_bootstrap_95_percent": [
+            -0.06192774412646303,
+            0.07434216430197103
+          ]
+        }
+      },
+      "Music": {
+        "creators": 109,
+        "face_present": {
+          "coef_log_views_per_sd": -0.08023285338688457,
+          "creator_bootstrap_95_percent": [
+            -0.2670014186209242,
+            0.11281351417613235
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": 0.006608149606061387,
+          "creator_bootstrap_95_percent": [
+            -0.15492458481144228,
+            0.16910000203396844
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.0930567876158181,
+          "creator_bootstrap_95_percent": [
+            -0.1045721909246824,
+            0.2822090643282026
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": -0.047296795892516355,
+          "creator_bootstrap_95_percent": [
+            -0.20110229235512053,
+            0.11039344203976167
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.5162818299854863,
+          "creator_bootstrap_95_percent": [
+            0.12184023753494651,
+            0.81386440116462
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": 0.1611661568265903,
+          "creator_bootstrap_95_percent": [
+            -0.15917376466571095,
+            0.46037580158536706
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": 0.09848381637607632,
+          "creator_bootstrap_95_percent": [
+            -0.01598701890048289,
+            0.2572989275650331
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": 0.17494366996158506,
+          "creator_bootstrap_95_percent": [
+            0.04456017198743932,
+            0.31755912680235393
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": -0.13915500754180712,
+          "creator_bootstrap_95_percent": [
+            -0.3304560723058223,
+            0.017571033658307797
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.035169082951021675,
+          "creator_bootstrap_95_percent": [
+            -0.15747956076521927,
+            0.0796166183321121
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": 0.06626891098295348,
+          "creator_bootstrap_95_percent": [
+            -0.0742708600716452,
+            0.1849652669164198
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.05096219661742214,
+          "creator_bootstrap_95_percent": [
+            -0.050091317065830795,
+            0.13991643220306452
+          ]
+        }
+      },
+      "News & Politics": {
+        "creators": 111,
+        "face_present": {
+          "coef_log_views_per_sd": 0.06446011950902618,
+          "creator_bootstrap_95_percent": [
+            -0.061520987915761514,
+            0.1939331682076027
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": 0.01537792828558732,
+          "creator_bootstrap_95_percent": [
+            -0.1279903445216333,
+            0.1408564711825893
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.04092845280045694,
+          "creator_bootstrap_95_percent": [
+            -0.035239727838882184,
+            0.11256822275695491
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": 0.13448394680244022,
+          "creator_bootstrap_95_percent": [
+            -0.15430238068192337,
+            0.3631461571642522
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.1160165546085249,
+          "creator_bootstrap_95_percent": [
+            -0.14765173284184255,
+            0.39924946722800114
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": -0.036347921736669224,
+          "creator_bootstrap_95_percent": [
+            -0.2386737743835287,
+            0.17943428125580094
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": -0.12941816617551227,
+          "creator_bootstrap_95_percent": [
+            -0.2742991839817885,
+            0.04952403528936198
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": -0.08437912906716105,
+          "creator_bootstrap_95_percent": [
+            -0.23710459653151694,
+            0.10840653922614255
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": 0.0950713315802036,
+          "creator_bootstrap_95_percent": [
+            -0.11050383528848838,
+            0.2635165352192273
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.016059780345802122,
+          "creator_bootstrap_95_percent": [
+            -0.13482012526218734,
+            0.10074442534543114
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": 0.037111323628879866,
+          "creator_bootstrap_95_percent": [
+            -0.06600849158566853,
+            0.1434728908636057
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.09596337960110944,
+          "creator_bootstrap_95_percent": [
+            -0.03007653499144592,
+            0.22453539311472295
+          ]
+        }
+      },
+      "Other": {
+        "creators": 334,
+        "face_present": {
+          "coef_log_views_per_sd": -0.04020131429721918,
+          "creator_bootstrap_95_percent": [
+            -0.13838848482485674,
+            0.057058099852435804
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": -0.0405499836060768,
+          "creator_bootstrap_95_percent": [
+            -0.08458040429850414,
+            -0.0020708486649109654
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.09081003789037058,
+          "creator_bootstrap_95_percent": [
+            -0.040452239404385776,
+            0.22850978714245201
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": -0.0644485484506409,
+          "creator_bootstrap_95_percent": [
+            -0.16358110318642594,
+            0.054421276343603435
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": -0.002269807800115513,
+          "creator_bootstrap_95_percent": [
+            -0.17530053728372963,
+            0.16869773819179162
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": -0.0006109986815786571,
+          "creator_bootstrap_95_percent": [
+            -0.13587474387950288,
+            0.11654007771375717
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": -0.05674425657824528,
+          "creator_bootstrap_95_percent": [
+            -0.15104053426271608,
+            0.07157097363495371
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": -0.007855821773900243,
+          "creator_bootstrap_95_percent": [
+            -0.12323850288355472,
+            0.08559660406197431
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": 0.029524159059243882,
+          "creator_bootstrap_95_percent": [
+            -0.09799692214996969,
+            0.14258931335135053
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": 0.023896207192239387,
+          "creator_bootstrap_95_percent": [
+            -0.04908561843893824,
+            0.10100990244471193
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": 0.022461728897123237,
+          "creator_bootstrap_95_percent": [
+            -0.0327096769144508,
+            0.07911845961449333
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.005483918594452124,
+          "creator_bootstrap_95_percent": [
+            -0.05080084204672537,
+            0.07983565176267347
+          ]
+        }
+      },
+      "People  Blogs": {
+        "creators": 700,
+        "face_present": {
+          "coef_log_views_per_sd": -0.022065979949929673,
+          "creator_bootstrap_95_percent": [
+            -0.08529020094098609,
+            0.03395234381232011
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": 0.014042510643837698,
+          "creator_bootstrap_95_percent": [
+            -0.022089931286794647,
+            0.057249421222651725
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.040767206711419125,
+          "creator_bootstrap_95_percent": [
+            -0.01984246648445416,
+            0.09818832001617542
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": -0.037008628599405964,
+          "creator_bootstrap_95_percent": [
+            -0.09445587464551784,
+            0.020954994552292917
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.06626040211779254,
+          "creator_bootstrap_95_percent": [
+            -0.053556932893880776,
+            0.18113484723675305
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": 0.03487677385973909,
+          "creator_bootstrap_95_percent": [
+            -0.03517925590824943,
+            0.0992638052353664
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": -0.04896808301040265,
+          "creator_bootstrap_95_percent": [
+            -0.1102048392118852,
+            0.008882709056098328
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": 0.03256959289075206,
+          "creator_bootstrap_95_percent": [
+            -0.03272464379619615,
+            0.10262973702220063
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": 0.029144798558852155,
+          "creator_bootstrap_95_percent": [
+            -0.05027849317945101,
+            0.11104912649782481
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.05869672029611683,
+          "creator_bootstrap_95_percent": [
+            -0.11356855412286808,
+            -0.007915163546223822
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": -0.006368129894821334,
+          "creator_bootstrap_95_percent": [
+            -0.05046202482021779,
+            0.04447293088864312
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.006842131357409541,
+          "creator_bootstrap_95_percent": [
+            -0.04094865180345177,
+            0.053714272250182764
+          ]
+        }
+      },
+      "Sports": {
+        "creators": 129,
+        "face_present": {
+          "coef_log_views_per_sd": -0.03428628237564564,
+          "creator_bootstrap_95_percent": [
+            -0.2143371277849348,
+            0.13010172943961779
+          ]
+        },
+        "face_area": {
+          "coef_log_views_per_sd": 0.06962867688294049,
+          "creator_bootstrap_95_percent": [
+            -0.03357588946027469,
+            0.18586588983546434
+          ]
+        },
+        "face_count": {
+          "coef_log_views_per_sd": 0.07787654990759343,
+          "creator_bootstrap_95_percent": [
+            -0.03003727507498065,
+            0.17952555510867232
+          ]
+        },
+        "text_present": {
+          "coef_log_views_per_sd": 0.08036821521572153,
+          "creator_bootstrap_95_percent": [
+            -0.09429178003638836,
+            0.23893875970085268
+          ]
+        },
+        "text_area": {
+          "coef_log_views_per_sd": 0.13924859861867003,
+          "creator_bootstrap_95_percent": [
+            -0.102520623142361,
+            0.39955174429848933
+          ]
+        },
+        "text_boxes": {
+          "coef_log_views_per_sd": -0.04517027281730521,
+          "creator_bootstrap_95_percent": [
+            -0.18362881074359808,
+            0.08093357496396378
+          ]
+        },
+        "brightness": {
+          "coef_log_views_per_sd": -0.0875289997252623,
+          "creator_bootstrap_95_percent": [
+            -0.23949500689471692,
+            0.0662133340032672
+          ]
+        },
+        "saturation": {
+          "coef_log_views_per_sd": -0.11431878048407267,
+          "creator_bootstrap_95_percent": [
+            -0.31735286935239526,
+            0.09563284383267975
+          ]
+        },
+        "colorfulness": {
+          "coef_log_views_per_sd": 0.1328217486540965,
+          "creator_bootstrap_95_percent": [
+            -0.06946968714469037,
+            0.3308512034865308
+          ]
+        },
+        "contrast": {
+          "coef_log_views_per_sd": -0.013598500341002158,
+          "creator_bootstrap_95_percent": [
+            -0.14519976271209376,
+            0.11467635952025519
+          ]
+        },
+        "edge_density": {
+          "coef_log_views_per_sd": 0.02315119648359843,
+          "creator_bootstrap_95_percent": [
+            -0.10674389576771957,
+            0.16043892470151355
+          ]
+        },
+        "color_count": {
+          "coef_log_views_per_sd": 0.11430999457854603,
+          "creator_bootstrap_95_percent": [
+            0.00694866637783357,
+            0.2315086375873464
+          ]
+        }
+      }
+    },
+    "heterogeneity_permutation_p": {
+      "face_present": 0.8285857071464268,
+      "face_area": 0.4062968515742129,
+      "face_count": 0.4737631184407796,
+      "text_present": 0.32233883058470764,
+      "text_area": 0.09995002498750624,
+      "text_boxes": 0.7071464267866067,
+      "brightness": 0.5922038980509745,
+      "saturation": 0.1329335332333833,
+      "colorfulness": 0.4222888555722139,
+      "contrast": 0.697151424287856,
+      "edge_density": 0.6441779110444777,
+      "color_count": 0.504247876061969
+    }
+  }
+}

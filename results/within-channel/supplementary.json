@@ -1,0 +1,410 @@
+{
+  "source_predictions": "artifacts/within_channel/predictions.csv",
+  "title_scripts": {
+    "all_videos": {
+      "videos": 143111,
+      "shares": {
+        "LATIN": 0.3758,
+        "CJK": 0.2153,
+        "KANA": 0.1387,
+        "HANGUL": 0.1199,
+        "CYRILLIC": 0.1004,
+        "DEVANAGARI": 0.0482,
+        "OTHER": 0.0009,
+        "ARABIC": 0.0005,
+        "NONE": 0.0002,
+        "THAI": 0.0001,
+        "BENGALI": 0.0001,
+        "TAMIL": 0.0001
+      },
+      "ascii_only_title_share": 0.2076
+    },
+    "repeated_cohort": {
+      "videos": 17985,
+      "shares": {
+        "LATIN": 0.4237,
+        "CJK": 0.2833,
+        "HANGUL": 0.1032,
+        "CYRILLIC": 0.0846,
+        "KANA": 0.0523,
+        "DEVANAGARI": 0.0487,
+        "OTHER": 0.0024,
+        "ARABIC": 0.0013,
+        "NONE": 0.0003,
+        "THAI": 0.0001
+      },
+      "ascii_only_title_share": 0.2334
+    }
+  },
+  "duration_within_creator": {
+    "creators": 1767,
+    "mean_spearman": 0.1537121307702978,
+    "creator_bootstrap_95_percent": [
+      0.13237897203111598,
+      0.17484465872701263
+    ],
+    "share_of_creators_positive": 0.6344086021505376,
+    "by_category": {
+      "People  Blogs": {
+        "creators": 695,
+        "mean_spearman": 0.1390348524123388
+      },
+      "Education": {
+        "creators": 280,
+        "mean_spearman": 0.13022574598451947
+      },
+      "Sports": {
+        "creators": 129,
+        "mean_spearman": 0.20517828140414787
+      },
+      "Howto  Style": {
+        "creators": 111,
+        "mean_spearman": 0.15031290591595622
+      },
+      "News & Politics": {
+        "creators": 111,
+        "mean_spearman": 0.2691251139333972
+      },
+      "Music": {
+        "creators": 108,
+        "mean_spearman": 0.05049465393928693
+      },
+      "Film  Animation": {
+        "creators": 89,
+        "mean_spearman": 0.18541796870373956
+      },
+      "Nonprofits  Activism": {
+        "creators": 47,
+        "mean_spearman": 0.04412746652052651
+      },
+      "Science  Technology": {
+        "creators": 44,
+        "mean_spearman": 0.20388525432404841
+      }
+    }
+  },
+  "by_title_script": {
+    "682": {
+      "latin_script_creators": {
+        "creators": 735,
+        "pairwise_accuracy": {
+          "metadata": 0.5615309358526129,
+          "title": 0.5349010018476256,
+          "thumbnail": 0.5276542099076826,
+          "title_relative": 0.5509586831688196,
+          "thumbnail_relative": 0.5538459081531207
+        },
+        "thumbnail_minus_title": {
+          "mean": -0.007246791939942903,
+          "creator_bootstrap_95_percent": [
+            -0.02012285869498242,
+            0.005257817062499624
+          ]
+        },
+        "thumbnail_relative_minus_title_relative": {
+          "mean": 0.0028872249843011713,
+          "creator_bootstrap_95_percent": [
+            -0.007669927481257268,
+            0.013457374490106172
+          ]
+        }
+      },
+      "other_script_creators": {
+        "creators": 1040,
+        "pairwise_accuracy": {
+          "metadata": 0.5443395263304823,
+          "title": 0.52880242416007,
+          "thumbnail": 0.526043009814361,
+          "title_relative": 0.5402555725404835,
+          "thumbnail_relative": 0.5368352118565943
+        },
+        "thumbnail_minus_title": {
+          "mean": -0.0027594143457089835,
+          "creator_bootstrap_95_percent": [
+            -0.014127835760885254,
+            0.008198027654838885
+          ]
+        },
+        "thumbnail_relative_minus_title_relative": {
+          "mean": -0.003420360683889266,
+          "creator_bootstrap_95_percent": [
+            -0.012894266577395484,
+            0.005867219800479511
+          ]
+        }
+      }
+    },
+    "683": {
+      "latin_script_creators": {
+        "creators": 735,
+        "pairwise_accuracy": {
+          "metadata": 0.562470536162354,
+          "title": 0.530821301176953,
+          "thumbnail": 0.5191131367927211,
+          "title_relative": 0.5544129085870676,
+          "thumbnail_relative": 0.5552257254208987
+        },
+        "thumbnail_minus_title": {
+          "mean": -0.011708164384232009,
+          "creator_bootstrap_95_percent": [
+            -0.024874042067175074,
+            0.00132196383315461
+          ]
+        },
+        "thumbnail_relative_minus_title_relative": {
+          "mean": 0.0008128168338310594,
+          "creator_bootstrap_95_percent": [
+            -0.009067383599273728,
+            0.011002812569942686
+          ]
+        }
+      },
+      "other_script_creators": {
+        "creators": 1040,
+        "pairwise_accuracy": {
+          "metadata": 0.546080327452305,
+          "title": 0.534802256347655,
+          "thumbnail": 0.5202541004114744,
+          "title_relative": 0.5449433432717856,
+          "thumbnail_relative": 0.5385870877627749
+        },
+        "thumbnail_minus_title": {
+          "mean": -0.014548155936180363,
+          "creator_bootstrap_95_percent": [
+            -0.025963780430435634,
+            -0.003350315630615901
+          ]
+        },
+        "thumbnail_relative_minus_title_relative": {
+          "mean": -0.006356255509010633,
+          "creator_bootstrap_95_percent": [
+            -0.015388655345676142,
+            0.0024674392182764643
+          ]
+        }
+      }
+    }
+  },
+  "face_count_groups": {
+    "note": "creator fixed effects; percent views vs. no detected face; associations only",
+    "groups_with_duration": {
+      "videos": 17985,
+      "creators": 1778,
+      "faces_1": {
+        "percent_views": -3.4263918525314914,
+        "creator_bootstrap_95_percent": [
+          -9.526591163496365,
+          3.0799578819207643
+        ],
+        "p": 0.29644117749734034,
+        "videos_in_group": 5992
+      },
+      "faces_2": {
+        "percent_views": 6.779227711784061,
+        "creator_bootstrap_95_percent": [
+          -0.9177652339485871,
+          15.426984620636173
+        ],
+        "p": 0.08982880495001569,
+        "videos_in_group": 2799
+      },
+      "faces_3_4": {
+        "percent_views": 15.567184885349256,
+        "creator_bootstrap_95_percent": [
+          3.563069467674222,
+          28.821944828543693
+        ],
+        "p": 0.010150033479851711,
+        "videos_in_group": 1766
+      },
+      "faces_5plus": {
+        "percent_views": 9.945594393790726,
+        "creator_bootstrap_95_percent": [
+          -3.184656973869452,
+          23.99149625860255
+        ],
+        "p": 0.13106357992272202,
+        "videos_in_group": 849
+      }
+    },
+    "groups_with_other_layout_and_duration": {
+      "videos": 17985,
+      "creators": 1778,
+      "faces_1": {
+        "percent_views": -2.7451073484739608,
+        "creator_bootstrap_95_percent": [
+          -9.007299497748802,
+          4.0953384991217385
+        ],
+        "p": 0.4214569345761857,
+        "videos_in_group": 5992
+      },
+      "faces_2": {
+        "percent_views": 7.5009407903378875,
+        "creator_bootstrap_95_percent": [
+          -0.14552503670207556,
+          16.38886204445671
+        ],
+        "p": 0.06939877088571508,
+        "videos_in_group": 2799
+      },
+      "faces_3_4": {
+        "percent_views": 16.135812255631045,
+        "creator_bootstrap_95_percent": [
+          4.0120286132298775,
+          29.64064788065987
+        ],
+        "p": 0.007892817473253128,
+        "videos_in_group": 1766
+      },
+      "faces_5plus": {
+        "percent_views": 10.11644201168989,
+        "creator_bootstrap_95_percent": [
+          -2.9338622772115124,
+          24.069497906237203
+        ],
+        "p": 0.12434583700002741,
+        "videos_in_group": 849
+      }
+    },
+    "per_face_excluding_5plus": {
+      "videos": 17136,
+      "creators": 1765,
+      "face_count": {
+        "percent_views": 5.4867500301788805,
+        "creator_bootstrap_95_percent": [
+          2.185102277124069,
+          9.200294083039884
+        ],
+        "p": 0.0014053818859815874,
+        "videos_in_group": null
+      }
+    }
+  },
+  "smtpd_scale_benchmark": {
+    "682": {
+      "day_1": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.9669458937347146,
+          "src_pearson": 0.8166768227330812,
+          "spearman": 0.8227205873073068
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.8147635740040524,
+          "src_pearson": 0.8436337359692929,
+          "spearman": 0.8489230492922843
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.7709042858593105,
+          "src_pearson": 0.851265711512079,
+          "spearman": 0.8565295210214737
+        }
+      },
+      "day_7": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.8178998965370312,
+          "src_pearson": 0.813718299923499,
+          "spearman": 0.8188821158731091
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.651330715234072,
+          "src_pearson": 0.8465550018321736,
+          "spearman": 0.8494469090541015
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.5927890993109641,
+          "src_pearson": 0.8574204749659904,
+          "spearman": 0.8598079268398072
+        }
+      },
+      "day_30": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.6830076187689271,
+          "src_pearson": 0.803342843003903,
+          "spearman": 0.8077937041736023
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.535294556800855,
+          "src_pearson": 0.8367064591823119,
+          "spearman": 0.8400048197474461
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.4816570524286174,
+          "src_pearson": 0.8480944210740106,
+          "spearman": 0.8507612697988135
+        }
+      }
+    },
+    "683": {
+      "day_1": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.9622663595096002,
+          "src_pearson": 0.8174030181396756,
+          "spearman": 0.8225822460623082
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.8088889394934573,
+          "src_pearson": 0.844630446293786,
+          "spearman": 0.8494865311697357
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.766697353651777,
+          "src_pearson": 0.8522051076504964,
+          "spearman": 0.8571562256364391
+        }
+      },
+      "day_7": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.7964051397316252,
+          "src_pearson": 0.8178891385191238,
+          "spearman": 0.820218614422237
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.64341218197751,
+          "src_pearson": 0.846943376894182,
+          "spearman": 0.8491481611759703
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.600291324213517,
+          "src_pearson": 0.8558276820188758,
+          "spearman": 0.8583460978441947
+        }
+      },
+      "day_30": {
+        "metadata": {
+          "videos": 5000,
+          "mae": 1.6741934154945672,
+          "src_pearson": 0.8054428902613916,
+          "spearman": 0.8088165739494347
+        },
+        "clip_title_baseline": {
+          "videos": 5000,
+          "mae": 1.5428867211625827,
+          "src_pearson": 0.8349139313910832,
+          "spearman": 0.8385349779346597
+        },
+        "clip_image": {
+          "videos": 5000,
+          "mae": 1.4678584601995088,
+          "src_pearson": 0.8503238874227632,
+          "spearman": 0.852239999953138
+        }
+      }
+    }
+  }
+}

@@ -18,8 +18,14 @@ from PIL import Image, ImageOps
 
 from .data import CATEGORIES, DAYS, SOURCE_HASH, decode_views, uploader_handle
 
-DEFAULT_METADATA = Path.home() / "Downloads/basic_view_pn.csv"
-DEFAULT_ARCHIVE = Path.home() / "Downloads/img_yt.zip"
+def _project_or_downloads(name):
+    # Prefer a copy in the project folder (the working directory); otherwise ~/Downloads.
+    local = Path(name)
+    return local if local.is_file() else Path.home() / "Downloads" / name
+
+
+DEFAULT_METADATA = _project_or_downloads("basic_view_pn.csv")
+DEFAULT_ARCHIVE = _project_or_downloads("img_yt.zip")
 DEFAULT_OUTPUT = Path("artifacts/full_corpus")
 VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
 FORMAT_MARKER = re.compile(

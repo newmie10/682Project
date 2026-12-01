@@ -1,0 +1,246 @@
+{
+  "day": 30,
+  "source_predictions": "results/thumbnail-information/predictions.csv",
+  "split_sha256": "3ece6181ee41d9ca03fffcc7d55e6218cadc8bf3cc693fddc41f31eea293e9c3",
+  "weighting": "equal weight per creator; ties in forecasts count as half",
+  "cohorts": {
+    "repeated": {
+      "videos": 17985,
+      "creators": 1778,
+      "channel_context": {
+        "between_creator_variance_share": 0.9038502329160911,
+        "videos_with_other_creator_videos": 17985,
+        "leave_one_out_creator_median_log1p_mae": 0.7351362510641639
+      },
+      "seeds": {
+        "682": {
+          "log1p_mae": {
+            "title": 1.5023385927988968,
+            "original": 1.4504892737892403
+          },
+          "pairwise_accuracy": {
+            "creators": 1775,
+            "title": {
+              "mean": 0.5146613369950184,
+              "creator_bootstrap_95_percent": [
+                0.5068291011186354,
+                0.5226225766818494
+              ]
+            },
+            "original": {
+              "mean": 0.5182044519413879,
+              "creator_bootstrap_95_percent": [
+                0.5100530176444003,
+                0.5266306250378029
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.0035431149463695058,
+              "creator_bootstrap_95_percent": [
+                -0.0051494863236666395,
+                0.012213945114810736
+              ]
+            }
+          },
+          "spearman": {
+            "creators": 1772,
+            "title": {
+              "mean": 0.03637440955123618,
+              "creator_bootstrap_95_percent": [
+                0.01689643627689528,
+                0.055630897440966456
+              ]
+            },
+            "original": {
+              "mean": 0.0490778020281942,
+              "creator_bootstrap_95_percent": [
+                0.02879175815852369,
+                0.0696461699119402
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.012703392476958024,
+              "creator_bootstrap_95_percent": [
+                -0.008793177610144755,
+                0.03394959092427503
+              ]
+            }
+          }
+        },
+        "683": {
+          "log1p_mae": {
+            "title": 1.5046931755695419,
+            "original": 1.4564502714610492
+          },
+          "pairwise_accuracy": {
+            "creators": 1775,
+            "title": {
+              "mean": 0.5214866009988495,
+              "creator_bootstrap_95_percent": [
+                0.5135983246193304,
+                0.529590813414134
+              ]
+            },
+            "original": {
+              "mean": 0.5216560166613168,
+              "creator_bootstrap_95_percent": [
+                0.5135350833081681,
+                0.529797299115382
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.00016941566246727523,
+              "creator_bootstrap_95_percent": [
+                -0.008819301663452005,
+                0.009149996420578076
+              ]
+            }
+          },
+          "spearman": {
+            "creators": 1773,
+            "title": {
+              "mean": 0.05119238239734728,
+              "creator_bootstrap_95_percent": [
+                0.031365151924823226,
+                0.07122393949834363
+              ]
+            },
+            "original": {
+              "mean": 0.05775284417387891,
+              "creator_bootstrap_95_percent": [
+                0.037840373783956986,
+                0.07834965118886301
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.006560461776531621,
+              "creator_bootstrap_95_percent": [
+                -0.015326448170588126,
+                0.028628200664695094
+              ]
+            }
+          }
+        }
+      }
+    },
+    "fresh": {
+      "videos": 5000,
+      "creators": 4607,
+      "channel_context": {
+        "between_creator_variance_share": 0.992340832326587,
+        "videos_with_other_creator_videos": 653,
+        "leave_one_out_creator_median_log1p_mae": 0.8000752371855754
+      },
+      "seeds": {
+        "682": {
+          "log1p_mae": {
+            "title": 1.3073856022227948,
+            "original": 1.2717275045696894
+          },
+          "pairwise_accuracy": {
+            "creators": 257,
+            "title": {
+              "mean": 0.5344861904200425,
+              "creator_bootstrap_95_percent": [
+                0.47887390090454296,
+                0.5892482601164508
+              ]
+            },
+            "original": {
+              "mean": 0.49386443647144035,
+              "creator_bootstrap_95_percent": [
+                0.4392493655285484,
+                0.5498215829781978
+              ]
+            },
+            "original_minus_title": {
+              "mean": -0.04062175394860219,
+              "creator_bootstrap_95_percent": [
+                -0.09791723165507212,
+                0.016905446207488947
+              ]
+            }
+          },
+          "spearman": {
+            "creators": 70,
+            "title": {
+              "mean": 0.01239130777013875,
+              "creator_bootstrap_95_percent": [
+                -0.13913845832286265,
+                0.16275133241484468
+              ]
+            },
+            "original": {
+              "mean": 0.07196888050803396,
+              "creator_bootstrap_95_percent": [
+                -0.08956345551069696,
+                0.2334747482221287
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.05957757273789522,
+              "creator_bootstrap_95_percent": [
+                -0.08770130824668516,
+                0.2074259278179234
+              ]
+            }
+          }
+        },
+        "683": {
+          "log1p_mae": {
+            "title": 1.3039607866619267,
+            "original": 1.2769937911615317
+          },
+          "pairwise_accuracy": {
+            "creators": 257,
+            "title": {
+              "mean": 0.5066561950803197,
+              "creator_bootstrap_95_percent": [
+                0.45140646669586365,
+                0.5601223217444034
+              ]
+            },
+            "original": {
+              "mean": 0.5264473529064969,
+              "creator_bootstrap_95_percent": [
+                0.4702846067680697,
+                0.5812356050780175
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.019791157826177286,
+              "creator_bootstrap_95_percent": [
+                -0.04246825186270711,
+                0.0810335708390183
+              ]
+            }
+          },
+          "spearman": {
+            "creators": 69,
+            "title": {
+              "mean": 0.11655548959904785,
+              "creator_bootstrap_95_percent": [
+                -0.037113243383662675,
+                0.2695389295909341
+              ]
+            },
+            "original": {
+              "mean": 0.2214230292183526,
+              "creator_bootstrap_95_percent": [
+                0.05988746547255356,
+                0.37929361386267935
+              ]
+            },
+            "original_minus_title": {
+              "mean": 0.10486753961930478,
+              "creator_bootstrap_95_percent": [
+                -0.03971405150229895,
+                0.2504713823969573
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "videos_checked": 3556,
+  "creators": 1778,
+  "hash_threshold_bits_of_64": 10,
+  "status_counts": {
+    "unchanged": 2570,
+    "changed": 25,
+    "unavailable": 961
+  },
+  "changed_share_of_available": 0.009633911368015413,
+  "archive_auto_frame_share": 0.1849039749888343,
+  "current_auto_frame_share": 0.1859633437639696,
+  "static_video_share": 0.1371868978805395,
+  "archive_to_current_distance_histogram": [
+    2557,
+    0,
+    4,
+    0,
+    6,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    5,
+    0,
+    2,
+    0,
+    4,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "by_category": {
+    "Autos  Vehicles": {
+      "videos": 63,
+      "changed_share": 0.015873015873015872,
+      "static_video_share": 0.047619047619047616,
+      "archive_auto_frame_share_of_labeled": 0.016666666666666666
+    },
+    "Comedy": {
+      "videos": 56,
+      "changed_share": 0.0,
+      "static_video_share": 0.07142857142857142,
+      "archive_auto_frame_share_of_labeled": 0.1346153846153846
+    },
+    "Education": {
+      "videos": 448,
+      "changed_share": 0.013392857142857142,
+      "static_video_share": 0.12276785714285714,
+      "archive_auto_frame_share_of_labeled": 0.16030534351145037
+    },
+    "Entertainment": {
+      "videos": 37,
+      "changed_share": 0.0,
+      "static_video_share": 0.16216216216216217,
+      "archive_auto_frame_share_of_labeled": 0.22580645161290322
+    },
+    "Film  Animation": {
+      "videos": 100,
+      "changed_share": 0.03,
+      "static_video_share": 0.12,
+      "archive_auto_frame_share_of_labeled": 0.13636363636363635
+    },
+    "Gaming": {
+      "videos": 45,
+      "changed_share": 0.0,
+      "static_video_share": 0.022222222222222223,
+      "archive_auto_frame_share_of_labeled": 0.18181818181818182
+    },
+    "Howto  Style": {
+      "videos": 128,
+      "changed_share": 0.0234375,
+      "static_video_share": 0.046875,
+      "archive_auto_frame_share_of_labeled": 0.06557377049180328
+    },
+    "Music": {
+      "videos": 145,
+      "changed_share": 0.006896551724137931,
+      "static_video_share": 0.27586206896551724,
+      "archive_auto_frame_share_of_labeled": 0.3333333333333333
+    },
+    "News & Politics": {
+      "videos": 202,
+      "changed_share": 0.0,
+      "static_video_share": 0.0891089108910891,
+      "archive_auto_frame_share_of_labeled": 0.043478260869565216
+    },
+    "Nonprofits  Activism": {
+      "videos": 82,
+      "changed_share": 0.0,
+      "static_video_share": 0.15853658536585366,
+      "archive_auto_frame_share_of_labeled": 0.2608695652173913
+    },
+    "People  Blogs": {
+      "videos": 919,
+      "changed_share": 0.01088139281828074,
+      "static_video_share": 0.16648531011969533,
+      "archive_auto_frame_share_of_labeled": 0.2879581151832461
+    },
+    "Science  Technology": {
+      "videos": 77,
+      "changed_share": 0.012987012987012988,
+      "static_video_share": 0.06493506493506493,
+      "archive_auto_frame_share_of_labeled": 0.08333333333333333
+    },
+    "Sports": {
+      "videos": 236,
+      "changed_share": 0.0,
+      "static_video_share": 0.16101694915254236,
+      "archive_auto_frame_share_of_labeled": 0.07575757575757576
+    }
+  },
+  "channel_relative_views": {
+    "changed_minus_unchanged": {
+      "videos_true": 25,
+      "videos_false": 2570,
+      "mean_true": 0.2067783356651173,
+      "mean_false": 0.04116819496861444,
+      "difference_true_minus_false": 0.16561014069650287,
+      "creator_bootstrap_95_percent": [
+        -0.21959383583897651,
+        0.6189839192260124
+      ]
+    },
+    "auto_frame_minus_custom_excluding_static": {
+      "videos_true": 414,
+      "videos_false": 1823,
+      "mean_true": 0.006666285894290392,
+      "mean_false": 0.05958005258723271,
+      "difference_true_minus_false": -0.052913766692942316,
+      "creator_bootstrap_95_percent": [
+        -0.14449864940586415,
+        0.03780750376056197
+      ]
+    }
+  },
+  "unchanged_only_within_creator_pairwise": {
+    "creators": 1236,
+    "title": 0.5355987055016181,
+    "thumbnail": 0.529126213592233,
+    "note": "Step 2 CLIP forecasts, seed 682; small sample, descriptive only"
+  }
+}
