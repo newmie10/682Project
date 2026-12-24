@@ -1,5 +1,7 @@
 # Can a thumbnail improve a YouTube view forecast?
 
+**[Read the paper](paper.pdf)** · Tyler Callahan, Turag Ikbal, Rohit Joshi, Sam Newman
+
 Our CS 682 study predicts cumulative YouTube views after 1, 7, and 30 days. We compare category and recorded subscriber features alone, with the title, and with both title and thumbnail. The final benchmark trained on 132,769 videos and scored 5,000 fresh videos.
 
 At day 30, adding thumbnails lowered mean absolute `log1p` view error by **3.3% and 4.4%** across two seeds. On the expanded repeated-upload cohort, swapping in an image from the same creator preserved forecast accuracy better than a matched swap from another creator. In a separate ResNet-50 experiment, thumbs downsampled to 64×64 still improved forecasts on the benchmark test set.
